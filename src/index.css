@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-light: #F4E0A5;
+  --color-gold: #D4AF37;
+  --color-gold-dark: #AA7C11;
+  --color-gold-shimmer: #F9F1C7;
+
+  --color-royal-black: #0D0D0D;
+  --color-royal-dark: #1A1A1A;
+  --color-royal-charcoal: #262626;
+  --color-royal-muted: #737373;
+
+  --color-beige-light: #FDFBF7;
+  --color-beige: #F7F3E9;
+  --color-beige-dark: #EBE3D5;
+
+  --color-burgundy-light: #A32A3E;
+  --color-burgundy: #800020;
+  --color-burgundy-dark: #58111A;
+
+  --color-sapphire-light: #1B355A;
+  --color-sapphire: #0A1931;
+  --color-sapphire-dark: #050E1E;
+
+  --color-emerald-light: #1E6F50;
+  --color-emerald: #0F5132;
+  --color-emerald-dark: #08301D;
+
+  --font-poppins: "Poppins", "Noto Sans Devanagari", "Noto Sans Gujarati", sans-serif;
+  --font-playfair: "Playfair Display", "Noto Sans Devanagari", "Noto Sans Gujarati", Georgia, serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-poppins);
+    background-color: #FDFBF7;
+    color: #0D0D0D;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-playfair);
+  }
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #AA7C11 0%, #D4AF37 45%, #800020 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glass-premium {
+  background: rgba(253, 251, 247, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.traditional-pattern {
+  background-image: radial-gradient(rgba(212, 175, 55, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

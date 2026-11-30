@@ -1,0 +1,6 @@
+{
+  "name": "Vivah - Marriage Biodata Builder",
+  "description": "Create elegant, print-ready Indian marriage biodatas in minutes with royal templates, live protected preview, and instant A4 PDF & PNG download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

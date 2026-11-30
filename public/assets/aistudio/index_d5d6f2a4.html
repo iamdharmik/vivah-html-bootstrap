@@ -1,0 +1,1525 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivah - Premium Marriage Biodata Builder</title>
+    
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="Create elegant, high-quality, print-ready Indian marriage biodatas in minutes. Choose from premium templates with royal gold accents and modern layouts.">
+    <meta name="keywords" content="marriage biodata, matrimonial biodata maker, premium biodata builder, indian wedding biodata, pdf biodata generator">
+    <meta name="author" content="Vivah Matrimonial">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            light: '#F4E0A5',
+                            DEFAULT: '#D4AF37',
+                            dark: '#AA7C11',
+                            shimmer: '#F9F1C7',
+                        },
+                        royal: {
+                            black: '#0D0D0D',
+                            dark: '#1A1A1A',
+                            charcoal: '#262626',
+                            muted: '#A3A3A3',
+                        },
+                        beige: {
+                            light: '#FDFBF7',
+                            DEFAULT: '#F7F3E9',
+                            dark: '#EBE3D5',
+                        },
+                        // Add luxury jewel tone accents
+                        burgundy: {
+                            light: '#A32A3E',
+                            DEFAULT: '#800020',
+                            dark: '#58111A',
+                            glow: 'rgba(128, 0, 32, 0.25)',
+                        },
+                        sapphire: {
+                            light: '#1B355A',
+                            DEFAULT: '#0A1931',
+                            dark: '#050E1E',
+                            glow: 'rgba(10, 25, 49, 0.25)',
+                        },
+                        emerald: {
+                            light: '#1E6F50',
+                            DEFAULT: '#0F5132',
+                            dark: '#08301D',
+                            glow: 'rgba(15, 81, 50, 0.25)',
+                        }
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        playfair: ['Playfair Display', 'serif'],
+                    },
+                    animation: {
+                        'spin-slow': 'spin 25s linear infinite',
+                        'pulse-subtle': 'pulse-subtle 4s ease-in-out infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'float-delayed': 'float 6s ease-in-out infinite 3s',
+                    },
+                    keyframes: {
+                        'pulse-subtle': {
+                            '0%, 100%': { transform: 'scale(1)', opacity: '0.9' },
+                            '50%': { transform: 'scale(1.05)', opacity: '1' },
+                        },
+                        'float': {
+                            '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+                            '50%': { transform: 'translateY(-15px) rotate(1.5deg)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Premium Styles and Gradients -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-beige-light font-poppins text-royal-black selection:bg-gold selection:text-royal-black overflow-x-hidden">
+
+    <!-- BACKGROUND VECTOR DECORATION -->
+    <div class="absolute inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute top-[10%] left-[-10%] w-[450px] h-[450px] rounded-full bg-burgundy/10 blur-[130px]"></div>
+        <div class="absolute top-[35%] right-[-10%] w-[550px] h-[550px] rounded-full bg-gold/10 blur-[160px]"></div>
+        <div class="absolute bottom-[20%] left-[10%] w-[500px] h-[500px] rounded-full bg-sapphire/10 blur-[140px]"></div>
+        <div class="absolute bottom-[2%] right-[5%] w-[400px] h-[400px] rounded-full bg-emerald/10 blur-[120px]"></div>
+        
+        <!-- Subtle traditional vector motif in bg -->
+        <svg class="absolute top-24 right-10 w-96 h-96 text-gold/10 opacity-30 animate-spin-slow" viewBox="0 0 100 100" fill="currentColor">
+            <path d="M50 0 C55 20, 80 20, 80 50 C80 80, 55 80, 50 100 C45 80, 20 80, 20 50 C20 20, 45 20, 50 0 Z" />
+            <circle cx="50" cy="50" r="10" fill="none" stroke="currentColor" stroke-width="1"/>
+            <circle cx="50" cy="50" r="25" fill="none" stroke="currentColor" stroke-width="0.5" stroke-dasharray="2"/>
+        </svg>
+        <svg class="absolute top-[60%] left-[-10%] w-96 h-96 text-gold/10 opacity-30 animate-spin-slow" style="animation-direction: reverse;" viewBox="0 0 100 100" fill="currentColor">
+            <path d="M50 0 C55 20, 80 20, 80 50 C80 80, 55 80, 50 100 C45 80, 20 80, 20 50 C20 20, 45 20, 50 0 Z" />
+            <circle cx="50" cy="50" r="15" fill="none" stroke="currentColor" stroke-width="0.75"/>
+        </svg>
+    </div>
+
+    <!-- 1. STICKY NAVBAR -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 py-5">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="glass-premium rounded-2xl md:rounded-full py-3 px-6 md:px-8 flex items-center justify-between shadow-md border border-gold/10">
+                <!-- Logo -->
+                <a href="#" class="flex items-center space-x-2 group">
+                    <div class="w-10 h-10 rounded-full bg-royal-black flex items-center justify-center border border-gold transition-transform group-hover:rotate-[15deg] duration-300">
+                        <i class="fa-solid fa-om text-gold text-lg"></i>
+                    </div>
+                    <span class="font-playfair text-xl md:text-2xl font-bold tracking-wider text-royal-black">
+                        VIVAH<span class="text-gold">.</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <ul class="hidden lg:flex items-center space-x-8 text-sm font-medium tracking-wide">
+                    <li><a href="#templates" class="text-royal-black hover:text-gold transition-colors duration-300">Templates</a></li>
+                    <li><a href="#features" class="text-royal-black hover:text-gold transition-colors duration-300">Features</a></li>
+                    <li><a href="#how-it-works" class="text-royal-black hover:text-gold transition-colors duration-300">How It Works</a></li>
+                    <li><a href="#live-preview" class="text-royal-black hover:text-gold transition-colors duration-300">Live Editor</a></li>
+                    <li><a href="#pricing" class="text-royal-black hover:text-gold transition-colors duration-300">Pricing</a></li>
+                    <li><a href="#faqs" class="text-royal-black hover:text-gold transition-colors duration-300">FAQs</a></li>
+                </ul>
+
+                <!-- CTA Button / Mobile Menu Toggle -->
+                <div class="flex items-center space-x-4">
+                    <a href="#live-preview" class="hidden md:inline-flex items-center justify-center px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider text-royal-black bg-gradient-to-r from-gold via-gold-shimmer to-gold-dark border border-gold/50 shadow-md hover:scale-105 hover:shadow-lg hover:shadow-gold/20 active:scale-95 transition-all duration-300">
+                        Create Biodata
+                    </a>
+                    
+                    <!-- Mobile Hamburger -->
+                    <button id="mobile-menu-btn" class="lg:hidden w-10 h-10 flex items-center justify-center rounded-full text-royal-black border border-gold/20 hover:bg-beige-dark/20 transition-all duration-300" aria-label="Toggle Menu">
+                        <i class="fa-solid fa-bars-staggered text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="hidden absolute top-24 left-4 right-4 z-40 lg:hidden">
+            <div class="glass-premium rounded-3xl p-6 shadow-2xl border border-gold/25 flex flex-col space-y-4">
+                <a href="#templates" class="mobile-link text-royal-black hover:text-gold py-2 border-b border-gold/5 font-medium">Templates</a>
+                <a href="#features" class="mobile-link text-royal-black hover:text-gold py-2 border-b border-gold/5 font-medium">Features</a>
+                <a href="#how-it-works" class="mobile-link text-royal-black hover:text-gold py-2 border-b border-gold/5 font-medium">How It Works</a>
+                <a href="#live-preview" class="mobile-link text-royal-black hover:text-gold py-2 border-b border-gold/5 font-medium">Live Editor</a>
+                <a href="#pricing" class="mobile-link text-royal-black hover:text-gold py-2 border-b border-gold/5 font-medium">Pricing</a>
+                <a href="#faqs" class="mobile-link text-royal-black hover:text-gold py-2 border-b border-gold/5 font-medium">FAQs</a>
+                <a href="#live-preview" class="mobile-link w-full py-3 mt-2 rounded-xl text-center text-sm font-semibold uppercase text-royal-black bg-gradient-to-r from-gold to-gold-dark shadow-md">
+                    Create Biodata
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="relative min-h-screen pt-32 pb-20 flex items-center overflow-hidden">
+        <div class="container mx-auto px-4 md:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Hero Left: Content -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center space-x-2 bg-white/60 border border-gold/45 rounded-full px-4 py-1.5 text-xs md:text-sm font-semibold shadow-sm backdrop-blur-sm animate-pulse-subtle">
+                        <span class="flex h-2 w-2 relative">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-burgundy opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-burgundy-dark"></span>
+                        </span>
+                        <span class="bg-gradient-to-r from-burgundy via-gold-dark to-sapphire-light bg-clip-text text-transparent">Premium Auspicious Matrimonial Layouts</span>
+                    </div>
+
+                    <h1 class="font-playfair text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-royal-black leading-tight">
+                        Create Beautiful <br class="hidden md:inline">
+                        <span class="gold-text-gradient font-playfair font-normal italic">Marriage Biodata</span> <br>
+                        in Minutes
+                    </h1>
+
+                    <p class="text-royal-charcoal/80 text-base md:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed font-light">
+                        Craft a stunning, print-ready PDF biodata designed with traditional Indian aesthetics and modern royal elements. Impress your prospective matches and family elders instantly.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#live-preview" class="w-full sm:w-auto px-8 py-4 rounded-full text-sm font-bold uppercase tracking-wider text-royal-black bg-gradient-to-r from-gold via-gold-shimmer to-gold-dark border border-gold/50 shadow-xl hover:shadow-gold/30 hover:scale-105 active:scale-95 transition-all duration-300 text-center">
+                            Create Biodata Now
+                        </a>
+                        <a href="#templates" class="w-full sm:w-auto px-8 py-4 rounded-full text-sm font-bold uppercase tracking-wider text-gold-dark border-2 border-gold/30 hover:border-gold hover:bg-gold/5 active:scale-95 transition-all duration-300 text-center flex items-center justify-center gap-2">
+                            <span>View Templates</span>
+                            <i class="fa-solid fa-arrow-down-long text-xs"></i>
+                        </a>
+                    </div>
+
+                    <!-- Micro Social Proof Stats -->
+                    <div class="grid grid-cols-3 gap-4 pt-8 border-t border-gold/15 max-w-md mx-auto lg:mx-0">
+                        <div>
+                            <div class="text-2xl md:text-3xl font-playfair font-bold text-royal-black count" data-target="25000">0</div>
+                            <div class="text-[10px] md:text-xs text-royal-muted font-medium uppercase tracking-wider">Happy Couples</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl md:text-3xl font-playfair font-bold text-royal-black count" data-target="50">0</div>
+                            <div class="text-[10px] md:text-xs text-royal-muted font-medium uppercase tracking-wider">Royal Themes</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl md:text-3xl font-playfair font-bold text-royal-black">4.9<span class="text-gold text-lg md:text-xl">★</span></div>
+                            <div class="text-[10px] md:text-xs text-royal-muted font-medium uppercase tracking-wider">User Rating</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Right: Interactive Graphic Mockup -->
+                <div class="lg:col-span-5 relative flex justify-center items-center">
+                    
+                    <!-- Circular Gold Mandala Bg Spinner -->
+                    <div class="absolute w-[350px] h-[350px] md:w-[450px] md:h-[450px] opacity-20 text-gold pointer-events-none z-0">
+                        <svg class="w-full h-full animate-spin-slow" viewBox="0 0 100 100" fill="currentColor">
+                            <path d="M50 0 C55 20, 80 20, 80 50 C80 80, 55 80, 50 100 C45 80, 20 80, 20 50 C20 20, 45 20, 50 0 Z" />
+                            <circle cx="50" cy="50" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="50" cy="50" r="30" fill="none" stroke="currentColor" stroke-width="0.5" stroke-dasharray="3"/>
+                        </svg>
+                    </div>
+
+                    <!-- Main Biodata Floating Frame -->
+                    <div class="relative w-[280px] md:w-[330px] aspect-[1/1.4] bg-white rounded-2xl shadow-2xl border-4 border-[#e9d288] p-5 z-10 overflow-hidden transform hover:scale-[1.02] transition-transform duration-500 animate-float">
+                        <!-- Red/Gold Traditional Header Motif -->
+                        <div class="text-center border-b border-gold pb-3 mb-4">
+                            <div class="flex justify-center space-x-1 mb-1">
+                                <i class="fa-solid fa-hands-praying text-[#a020f0] text-sm"></i>
+                                <span class="text-[10px] text-gold-dark font-playfair tracking-widest font-semibold uppercase">|| Shree Ganeshaya Namah ||</span>
+                            </div>
+                            <h3 class="font-playfair text-base md:text-lg font-bold text-royal-black tracking-wide">BIODATA</h3>
+                        </div>
+
+                        <!-- Biodata Content Lines -->
+                        <div class="space-y-4">
+                            <!-- Image Frame placeholder (Gold lined) -->
+                            <div class="float-right w-20 h-24 border border-gold-dark rounded p-0.5 bg-beige-light flex items-center justify-center">
+                                <div class="w-full h-full bg-[#fdfbf7] flex flex-col items-center justify-center text-gold opacity-60">
+                                    <i class="fa-solid fa-user-tie text-xl mb-1"></i>
+                                    <span class="text-[8px] uppercase tracking-tighter">Photo Slot</span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2">
+                                <h4 class="text-[9px] font-bold text-gold-dark tracking-wider uppercase border-b border-beige-dark pb-0.5">Personal Details</h4>
+                                <div class="grid grid-cols-12 gap-y-1 text-[9px]">
+                                    <span class="col-span-4 text-royal-muted">Full Name</span>
+                                    <span class="col-span-8 font-semibold text-royal-black">: Devendra R. Patel</span>
+
+                                    <span class="col-span-4 text-royal-muted">Birth Date</span>
+                                    <span class="col-span-8">: Oct 14, 1996</span>
+
+                                    <span class="col-span-4 text-royal-muted">Birth Time</span>
+                                    <span class="col-span-8">: 08:35 AM</span>
+
+                                    <span class="col-span-4 text-royal-muted">Rashi / Nak.</span>
+                                    <span class="col-span-8">: Tula / Chitra</span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2 pt-2 clear-both">
+                                <h4 class="text-[9px] font-bold text-gold-dark tracking-wider uppercase border-b border-beige-dark pb-0.5">Education & Career</h4>
+                                <div class="grid grid-cols-12 gap-y-1 text-[9px]">
+                                    <span class="col-span-4 text-royal-muted">Education</span>
+                                    <span class="col-span-8 font-semibold text-royal-black">: B.Tech Computer Science</span>
+
+                                    <span class="col-span-4 text-royal-muted">Occupation</span>
+                                    <span class="col-span-8">: Senior Software Engineer</span>
+
+                                    <span class="col-span-4 text-royal-muted">Company</span>
+                                    <span class="col-span-8">: Tech Corp, Pune</span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2 pt-2">
+                                <h4 class="text-[9px] font-bold text-gold-dark tracking-wider uppercase border-b border-beige-dark pb-0.5">Family Information</h4>
+                                <div class="grid grid-cols-12 gap-y-1 text-[9px]">
+                                    <span class="col-span-4 text-royal-muted">Father's Name</span>
+                                    <span class="col-span-8">: Rajesh Patel (Businessman)</span>
+
+                                    <span class="col-span-4 text-royal-muted">Mother's Name</span>
+                                    <span class="col-span-8">: Sunita Patel (Homemaker)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mini Gold Corner Borders -->
+                        <div class="absolute top-2 left-2 w-4 h-4 border-t-2 border-l-2 border-gold-dark"></div>
+                        <div class="absolute top-2 right-2 w-4 h-4 border-t-2 border-r-2 border-gold-dark"></div>
+                        <div class="absolute bottom-2 left-2 w-4 h-4 border-b-2 border-l-2 border-gold-dark"></div>
+                        <div class="absolute bottom-2 right-2 w-4 h-4 border-b-2 border-r-2 border-gold-dark"></div>
+                    </div>
+
+                    <!-- Floating Glass Card 1 (Top Left) -->
+                    <div class="absolute -top-6 -left-8 md:-left-12 glass-premium py-2.5 px-4 rounded-xl shadow-lg border border-gold/30 z-20 flex items-center space-x-3 transform -rotate-6 animate-float">
+                        <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-gold-dark">
+                            <i class="fa-solid fa-crown text-xs"></i>
+                        </div>
+                        <div>
+                            <div class="text-[10px] text-royal-muted font-medium">Premium Theme</div>
+                            <div class="text-xs font-bold text-royal-black">Royal Grace V1</div>
+                        </div>
+                    </div>
+
+                    <!-- Floating Glass Card 2 (Bottom Right) -->
+                    <div class="absolute -bottom-6 -right-6 md:-right-8 glass-premium py-2.5 px-4 rounded-xl shadow-lg border border-gold/30 z-20 flex items-center space-x-3 transform rotate-6 animate-float-delayed">
+                        <div class="w-8 h-8 rounded-full bg-green-100 flex items-center justify-center text-green-600">
+                            <i class="fa-solid fa-circle-check text-xs"></i>
+                        </div>
+                        <div>
+                            <div class="text-[10px] text-royal-muted font-medium">Download Format</div>
+                            <div class="text-xs font-bold text-royal-black">Ultra HD PDF</div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. PREMIUM TEMPLATE SHOWCASE -->
+    <section id="templates" class="py-24 bg-white relative">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 traditional-pattern"></div>
+        
+        <div class="container mx-auto px-4 md:px-8 relative z-10">
+            
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="text-gold-dark font-playfair font-medium tracking-widest text-sm uppercase">Curated Collection</span>
+                <h2 class="font-playfair text-3xl md:text-5xl font-bold mt-2 text-royal-black">Premium Royal Designs</h2>
+                <div class="w-24 h-0.5 bg-gold mx-auto mt-4 relative">
+                    <div class="absolute -top-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rotate-45 bg-gold-dark border border-white"></div>
+                </div>
+                <p class="text-royal-charcoal/80 font-light mt-6 text-sm md:text-base">
+                    Discover our collection of handcrafted matrimonial profiles, balancing timeless tradition and modern design aesthetics.
+                </p>
+            </div>
+
+            <!-- Categories Tabs -->
+            <div class="flex justify-center space-x-2 md:space-x-4 mb-12 reveal">
+                <button class="template-filter-btn active px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider border border-gold bg-royal-black text-gold hover:scale-105 transition-all duration-300 shadow-md" data-filter="all">All Themes</button>
+                <button class="template-filter-btn px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider border border-gold/20 bg-beige hover:border-gold hover:bg-gold/5 transition-all duration-300" data-filter="royal">Royal Gold</button>
+                <button class="template-filter-btn px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider border border-gold/20 bg-beige hover:border-gold hover:bg-gold/5 transition-all duration-300" data-filter="modern">Modern Minimal</button>
+                <button class="template-filter-btn px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider border border-gold/20 bg-beige hover:border-gold hover:bg-gold/5 transition-all duration-300" data-filter="traditional">Traditional</button>
+            </div>
+
+            <!-- Templates Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
+                
+                <!-- Card 1: Royal Crimson -->
+                <div class="template-card-container reveal group" data-category="traditional">
+                    <div class="template-card relative overflow-hidden bg-beige-light rounded-2xl border border-gold/20 shadow-lg hover:shadow-2xl hover:shadow-gold/10 hover:border-gold/60 transition-all duration-500 flex flex-col h-[400px]">
+                        <!-- Visual Miniature representation of the template inside the card -->
+                        <div class="p-6 flex-grow flex items-center justify-center overflow-hidden bg-[#800020]/5 relative">
+                            <!-- Custom HTML Miniature Matrimonial Profile -->
+                            <div class="w-[200px] h-[270px] bg-white rounded-lg border-2 border-[#800020] shadow-md p-3 relative flex flex-col justify-between transform group-hover:scale-105 transition-transform duration-500">
+                                <!-- Ganesh/Kalash Icon Header Mock -->
+                                <div class="text-center border-b border-[#800020]/30 pb-1 mb-2">
+                                    <div class="text-[7px] text-[#800020] font-bold">॥ श्री गणेशाय नमः ॥</div>
+                                    <div class="text-[9px] text-[#800020] font-playfair font-extrabold tracking-widest mt-0.5">BIODATA</div>
+                                </div>
+                                <div class="space-y-1.5 flex-grow text-[6px]">
+                                    <div class="w-8 h-10 border border-[#800020] float-right flex items-center justify-center bg-[#800020]/5 text-[#800020] opacity-50">
+                                        <i class="fa-solid fa-camera"></i>
+                                    </div>
+                                    <div class="font-bold text-[#800020] text-[6.5px] border-b border-[#800020]/10 pb-0.5 uppercase">Personal Details</div>
+                                    <div class="grid grid-cols-3 gap-y-0.5 text-[#333]">
+                                        <span class="font-semibold">Name</span><span class="col-span-2">: Rohan Sharma</span>
+                                        <span>Birth</span><span class="col-span-2">: 25 Nov 1995</span>
+                                    </div>
+                                    <div class="font-bold text-[#800020] text-[6.5px] border-b border-[#800020]/10 pb-0.5 uppercase pt-1 clear-both">Education & Work</div>
+                                    <div class="grid grid-cols-3 gap-y-0.5 text-[#333]">
+                                        <span class="font-semibold">Degree</span><span class="col-span-2">: MBA (Finance)</span>
+                                        <span>Income</span><span class="col-span-2">: 18 LPA</span>
+                                    </div>
+                                </div>
+                                <!-- Traditional ornamental red/gold border accent inside -->
+                                <div class="absolute top-1 left-1 bottom-1 right-1 border border-[#800020]/20 pointer-events-none"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Overlay Details -->
+                        <div class="p-5 border-t border-gold/15 bg-white flex justify-between items-center">
+                            <div>
+                                <h3 class="font-playfair font-bold text-royal-black text-lg">Royal Crimson</h3>
+                                <p class="text-xs text-royal-muted">Traditional Indian Wedding</p>
+                            </div>
+                            <span class="bg-[#800020]/10 text-[#800020] font-semibold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full">Classic</span>
+                        </div>
+
+                        <!-- Hover Overlay -->
+                        <div class="template-overlay absolute inset-0 bg-royal-black/85 backdrop-blur-sm opacity-0 transform translate-y-4 transition-all duration-300 flex flex-col justify-center items-center space-y-4 p-6 z-20">
+                            <h4 class="font-playfair text-xl font-bold text-gold text-center">Royal Crimson</h4>
+                            <p class="text-xs text-white/70 text-center max-w-[200px]">Perfect for traditional Gujarati, Marwari and Rajasthani wedding proposals.</p>
+                            <div class="flex space-x-3 w-full">
+                                <a href="#live-preview" onclick="selectTemplate('Royal Crimson')" class="flex-1 text-center py-2.5 bg-gradient-to-r from-gold to-gold-dark rounded-xl text-royal-black text-xs font-bold uppercase tracking-wider hover:scale-105 transition-transform duration-300">
+                                    Use Template
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Golden Grace -->
+                <div class="template-card-container reveal group" data-category="royal">
+                    <div class="template-card relative overflow-hidden bg-beige-light rounded-2xl border border-gold/20 shadow-lg hover:shadow-2xl hover:shadow-gold/10 hover:border-gold/60 transition-all duration-500 flex flex-col h-[400px]">
+                        <!-- Visual Miniature representation of the template inside the card -->
+                        <div class="p-6 flex-grow flex items-center justify-center overflow-hidden bg-gold/5 relative">
+                            <!-- Custom HTML Miniature Matrimonial Profile -->
+                            <div class="w-[200px] h-[270px] bg-white rounded-lg border-2 border-gold-dark shadow-md p-3 relative flex flex-col justify-between transform group-hover:scale-105 transition-transform duration-500">
+                                <!-- Ganesh/Kalash Icon Header Mock -->
+                                <div class="text-center border-b border-gold-dark/30 pb-1 mb-2">
+                                    <div class="text-[7px] text-gold-dark font-bold">॥ श्री गणेशाय नमः ॥</div>
+                                    <div class="text-[9px] text-gold-dark font-playfair font-extrabold tracking-widest mt-0.5">BIODATA</div>
+                                </div>
+                                <div class="space-y-1.5 flex-grow text-[6px]">
+                                    <div class="w-8 h-10 border border-gold-dark float-right flex items-center justify-center bg-gold/5 text-gold-dark opacity-50">
+                                        <i class="fa-solid fa-camera"></i>
+                                    </div>
+                                    <div class="font-bold text-gold-dark text-[6.5px] border-b border-gold-dark/10 pb-0.5 uppercase">Personal Details</div>
+                                    <div class="grid grid-cols-3 gap-y-0.5 text-[#333]">
+                                        <span class="font-semibold">Name</span><span class="col-span-2">: Neha Patel</span>
+                                        <span>Birth</span><span class="col-span-2">: 12 Jun 1997</span>
+                                    </div>
+                                    <div class="font-bold text-gold-dark text-[6.5px] border-b border-gold-dark/10 pb-0.5 uppercase pt-1 clear-both">Education & Work</div>
+                                    <div class="grid grid-cols-3 gap-y-0.5 text-[#333]">
+                                        <span class="font-semibold">Degree</span><span class="col-span-2">: M.Sc Data Science</span>
+                                        <span>Income</span><span class="col-span-2">: 15 LPA</span>
+                                    </div>
+                                </div>
+                                <!-- Traditional ornamental red/gold border accent inside -->
+                                <div class="absolute top-1 left-1 bottom-1 right-1 border border-gold-dark/20 pointer-events-none"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Overlay Details -->
+                        <div class="p-5 border-t border-gold/15 bg-white flex justify-between items-center">
+                            <div>
+                                <h3 class="font-playfair font-bold text-royal-black text-lg">Golden Grace</h3>
+                                <p class="text-xs text-royal-muted">Luxury Matte Gold</p>
+                            </div>
+                            <span class="bg-gold/10 text-gold-dark font-semibold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full">Premium</span>
+                        </div>
+
+                        <!-- Hover Overlay -->
+                        <div class="template-overlay absolute inset-0 bg-royal-black/85 backdrop-blur-sm opacity-0 transform translate-y-4 transition-all duration-300 flex flex-col justify-center items-center space-y-4 p-6 z-20">
+                            <h4 class="font-playfair text-xl font-bold text-gold text-center">Golden Grace</h4>
+                            <p class="text-xs text-white/70 text-center max-w-[200px]">A premium template featuring subtle matte gold borders, elegant typography, and a modern hierarchy.</p>
+                            <div class="flex space-x-3 w-full">
+                                <a href="#live-preview" onclick="selectTemplate('Golden Grace')" class="flex-1 text-center py-2.5 bg-gradient-to-r from-gold to-gold-dark rounded-xl text-royal-black text-xs font-bold uppercase tracking-wider hover:scale-105 transition-transform duration-300">
+                                    Use Template
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Elite Minimalist -->
+                <div class="template-card-container reveal group" data-category="modern">
+                    <div class="template-card relative overflow-hidden bg-beige-light rounded-2xl border border-gold/20 shadow-lg hover:shadow-2xl hover:shadow-gold/10 hover:border-gold/60 transition-all duration-500 flex flex-col h-[400px]">
+                        <!-- Visual Miniature representation of the template inside the card -->
+                        <div class="p-6 flex-grow flex items-center justify-center overflow-hidden bg-royal-black/5 relative">
+                            <!-- Custom HTML Miniature Matrimonial Profile -->
+                            <div class="w-[200px] h-[270px] bg-white rounded-lg border border-royal-black shadow-md p-3 relative flex flex-col justify-between transform group-hover:scale-105 transition-transform duration-500">
+                                <!-- Ganesh/Kalash Icon Header Mock -->
+                                <div class="text-center border-b border-royal-black/10 pb-1 mb-2">
+                                    <div class="text-[9px] text-royal-black font-playfair font-extrabold tracking-widest mt-0.5">MATRIMONIAL PROFILE</div>
+                                </div>
+                                <div class="space-y-1.5 flex-grow text-[6px]">
+                                    <div class="w-8 h-10 border border-royal-black float-right flex items-center justify-center bg-royal-black/5 text-royal-black opacity-50">
+                                        <i class="fa-solid fa-camera"></i>
+                                    </div>
+                                    <div class="font-bold text-royal-black text-[6.5px] border-b border-royal-black/10 pb-0.5 uppercase">Personal Info</div>
+                                    <div class="grid grid-cols-3 gap-y-0.5 text-[#333]">
+                                        <span class="font-semibold">Name</span><span class="col-span-2">: Aakash Mehta</span>
+                                        <span>Birth</span><span class="col-span-2">: 03 Apr 1994</span>
+                                    </div>
+                                    <div class="font-bold text-royal-black text-[6.5px] border-b border-royal-black/10 pb-0.5 uppercase pt-1 clear-both">Work & Career</div>
+                                    <div class="grid grid-cols-3 gap-y-0.5 text-[#333]">
+                                        <span class="font-semibold">Role</span><span class="col-span-2">: VP Product</span>
+                                        <span>Salary</span><span class="col-span-2">: 32 LPA</span>
+                                    </div>
+                                </div>
+                                <!-- Traditional ornamental red/gold border accent inside -->
+                                <div class="absolute top-1 left-1 bottom-1 right-1 border border-royal-black/10 pointer-events-none"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Overlay Details -->
+                        <div class="p-5 border-t border-gold/15 bg-white flex justify-between items-center">
+                            <div>
+                                <h3 class="font-playfair font-bold text-royal-black text-lg">Elite Minimalist</h3>
+                                <p class="text-xs text-royal-muted">Clean Modern Editorial</p>
+                            </div>
+                            <span class="bg-royal-black/5 text-royal-black font-semibold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full">Modern</span>
+                        </div>
+
+                        <!-- Hover Overlay -->
+                        <div class="template-overlay absolute inset-0 bg-royal-black/85 backdrop-blur-sm opacity-0 transform translate-y-4 transition-all duration-300 flex flex-col justify-center items-center space-y-4 p-6 z-20">
+                            <h4 class="font-playfair text-xl font-bold text-gold text-center">Elite Minimalist</h4>
+                            <p class="text-xs text-white/70 text-center max-w-[200px]">A sleek corporate style matrimonial biodata focusing on neat typography, high readability, and clean lines.</p>
+                            <div class="flex space-x-3 w-full">
+                                <a href="#live-preview" onclick="selectTemplate('Elite Minimalist')" class="flex-1 text-center py-2.5 bg-gradient-to-r from-gold to-gold-dark rounded-xl text-royal-black text-xs font-bold uppercase tracking-wider hover:scale-105 transition-transform duration-300">
+                                    Use Template
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Royal Blue Royalty -->
+                <div class="template-card-container reveal group" data-category="royal">
+                    <div class="template-card relative overflow-hidden bg-beige-light rounded-2xl border border-gold/20 shadow-lg hover:shadow-2xl hover:shadow-gold/10 hover:border-gold/60 transition-all duration-500 flex flex-col h-[400px]">
+                        <!-- Visual Miniature representation of the template inside the card -->
+                        <div class="p-6 flex-grow flex items-center justify-center overflow-hidden bg-[#0A1931]/5 relative">
+                            <!-- Custom HTML Miniature Matrimonial Profile -->
+                            <div class="w-[200px] h-[270px] bg-white rounded-lg border-2 border-[#0A1931] shadow-md p-3 relative flex flex-col justify-between transform group-hover:scale-105 transition-transform duration-500">
+                                <!-- Ganesh/Kalash Icon Header Mock -->
+                                <div class="text-center border-b border-[#0A1931]/30 pb-1 mb-2">
+                                    <div class="text-[7px] text-[#0A1931] font-bold">॥ श्री गणेशाय नमः ॥</div>
+                                    <div class="text-[9px] text-[#0A1931] font-playfair font-extrabold tracking-widest mt-0.5">BIODATA</div>
+                                </div>
+                                <div class="space-y-1.5 flex-grow text-[6px]">
+                                    <div class="w-8 h-10 border border-[#0A1931] float-right flex items-center justify-center bg-[#0A1931]/5 text-[#0A1931] opacity-50">
+                                        <i class="fa-solid fa-camera"></i>
+                                    </div>
+                                    <div class="font-bold text-[#0A1931] text-[6.5px] border-b border-[#0A1931]/10 pb-0.5 uppercase">Personal Info</div>
+                                    <div class="grid grid-cols-3 gap-y-0.5 text-[#333]">
+                                        <span class="font-semibold">Name</span><span class="col-span-2">: Preeti Joshi</span>
+                                        <span>Birth</span><span class="col-span-2">: 18 Sep 1996</span>
+                                    </div>
+                                    <div class="font-bold text-[#0A1931] text-[6.5px] border-b border-[#0A1931]/10 pb-0.5 uppercase pt-1 clear-both">Work & Family</div>
+                                    <div class="grid grid-cols-3 gap-y-0.5 text-[#333]">
+                                        <span class="font-semibold">Role</span><span class="col-span-2">: Architect</span>
+                                        <span>Father</span><span class="col-span-2">: Dr. K. Joshi</span>
+                                    </div>
+                                </div>
+                                <!-- Traditional ornamental red/gold border accent inside -->
+                                <div class="absolute top-1 left-1 bottom-1 right-1 border border-[#0A1931]/20 pointer-events-none"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Overlay Details -->
+                        <div class="p-5 border-t border-gold/15 bg-white flex justify-between items-center">
+                            <div>
+                                <h3 class="font-playfair font-bold text-royal-black text-lg">Royal Blue Royalty</h3>
+                                <p class="text-xs text-royal-muted">Sapphire & Gold Accents</p>
+                            </div>
+                            <span class="bg-[#0A1931]/10 text-[#0A1931] font-semibold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full">Royal</span>
+                        </div>
+
+                        <!-- Hover Overlay -->
+                        <div class="template-overlay absolute inset-0 bg-royal-black/85 backdrop-blur-sm opacity-0 transform translate-y-4 transition-all duration-300 flex flex-col justify-center items-center space-y-4 p-6 z-20">
+                            <h4 class="font-playfair text-xl font-bold text-gold text-center">Royal Blue Royalty</h4>
+                            <p class="text-xs text-white/70 text-center max-w-[200px]">A majestic navy blue outline layout featuring royal floral border vectors and sophisticated serif headings.</p>
+                            <div class="flex space-x-3 w-full">
+                                <a href="#live-preview" onclick="selectTemplate('Royal Blue Royalty')" class="flex-1 text-center py-2.5 bg-gradient-to-r from-gold to-gold-dark rounded-xl text-royal-black text-xs font-bold uppercase tracking-wider hover:scale-105 transition-transform duration-300">
+                                    Use Template
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5: Emerald Prosperity -->
+                <div class="template-card-container reveal group" data-category="traditional">
+                    <div class="template-card relative overflow-hidden bg-beige-light rounded-2xl border border-gold/20 shadow-lg hover:shadow-2xl hover:shadow-gold/10 hover:border-gold/60 transition-all duration-500 flex flex-col h-[400px]">
+                        <!-- Visual Miniature representation of the template inside the card -->
+                        <div class="p-6 flex-grow flex items-center justify-center overflow-hidden bg-emerald/5 relative">
+                            <!-- Custom HTML Miniature Matrimonial Profile -->
+                            <div class="w-[200px] h-[270px] bg-white rounded-lg border-2 border-[#0F5132] shadow-md p-3 relative flex flex-col justify-between transform group-hover:scale-105 transition-transform duration-500">
+                                <!-- Ganesh/Kalash Icon Header Mock -->
+                                <div class="text-center border-b border-[#0F5132]/30 pb-1 mb-2">
+                                    <div class="text-[7px] text-[#0F5132] font-bold">॥ श्री गणेशाय नमः ॥</div>
+                                    <div class="text-[9px] text-[#0F5132] font-playfair font-extrabold tracking-widest mt-0.5">BIODATA</div>
+                                </div>
+                                <div class="space-y-1.5 flex-grow text-[6px]">
+                                    <div class="w-8 h-10 border border-[#0F5132] float-right flex items-center justify-center bg-emerald/5 text-[#0F5132] opacity-50">
+                                        <i class="fa-solid fa-camera"></i>
+                                    </div>
+                                    <div class="font-bold text-[#0F5132] text-[6.5px] border-b border-[#0F5132]/10 pb-0.5 uppercase pt-0.5 clear-both">Personal Details</div>
+                                    <div class="grid grid-cols-3 gap-y-0.5 text-[#333]">
+                                        <span class="font-semibold text-royal-muted">Name</span><span class="col-span-2 font-bold">: Dr. Rohan Mehta</span>
+                                        <span class="text-royal-muted">Birth</span><span class="col-span-2">: 18 Dec 1994</span>
+                                    </div>
+                                    <div class="font-bold text-[#0F5132] text-[6.5px] border-b border-[#0F5132]/10 pb-0.5 uppercase pt-1.5">Education & Work</div>
+                                    <div class="grid grid-cols-3 gap-y-0.5 text-[#333]">
+                                        <span class="font-semibold text-royal-muted">Degree</span><span class="col-span-2 font-bold">: MD Pediatrics</span>
+                                        <span class="text-royal-muted">Income</span><span class="col-span-2">: 18 Lakhs / Yr</span>
+                                    </div>
+                                </div>
+                                <!-- Traditional ornamental red/gold border accent inside -->
+                                <div class="absolute top-1 left-1 bottom-1 right-1 border border-[#0F5132]/20 pointer-events-none"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Overlay Details -->
+                        <div class="p-5 border-t border-gold/15 bg-white flex justify-between items-center">
+                            <div>
+                                <h3 class="font-playfair font-bold text-royal-black text-lg">Emerald Prosperity</h3>
+                                <p class="text-xs text-royal-muted">Forest Green & Gold Foil</p>
+                            </div>
+                            <span class="bg-emerald/10 text-[#0F5132] font-semibold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full">Auspicious</span>
+                        </div>
+
+                        <!-- Hover Overlay -->
+                        <div class="template-overlay absolute inset-0 bg-royal-black/85 backdrop-blur-sm opacity-0 transform translate-y-4 transition-all duration-300 flex flex-col justify-center items-center space-y-4 p-6 z-20">
+                            <h4 class="font-playfair text-xl font-bold text-gold text-center">Emerald Prosperity</h4>
+                            <p class="text-xs text-white/70 text-center max-w-[200px]">A template representing abundance, trust, and growth, decorated with subtle emerald borders and classic gold fonts.</p>
+                            <div class="flex space-x-3 w-full">
+                                <a href="#live-preview" onclick="selectTemplate('Emerald Prosperity')" class="flex-1 text-center py-2.5 bg-gradient-to-r from-gold to-gold-dark rounded-xl text-royal-black text-xs font-bold uppercase tracking-wider hover:scale-105 transition-transform duration-300">
+                                    Use Template
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6: Contemporary Rose -->
+                <div class="template-card-container reveal group" data-category="modern">
+                    <div class="template-card relative overflow-hidden bg-beige-light rounded-2xl border border-gold/20 shadow-lg hover:shadow-2xl hover:shadow-gold/10 hover:border-gold/60 transition-all duration-500 flex flex-col h-[400px]">
+                        <!-- Visual Miniature representation of the template inside the card -->
+                        <div class="p-6 flex-grow flex items-center justify-center overflow-hidden bg-[#B85C38]/5 relative">
+                            <!-- Custom HTML Miniature Matrimonial Profile -->
+                            <div class="w-[200px] h-[270px] bg-white rounded-lg border-2 border-[#E07A5F] shadow-md p-3 relative flex flex-col justify-between transform group-hover:scale-105 transition-transform duration-500">
+                                <!-- Ganesh/Kalash Icon Header Mock -->
+                                <div class="text-center border-b border-[#E07A5F]/30 pb-1 mb-2">
+                                    <div class="text-[9px] text-[#E07A5F] font-playfair font-extrabold tracking-widest mt-0.5">BIODATA</div>
+                                </div>
+                                <div class="space-y-1.5 flex-grow text-[6px]">
+                                    <div class="w-8 h-10 border border-[#E07A5F] float-right flex items-center justify-center bg-[#E07A5F]/5 text-[#E07A5F] opacity-50">
+                                        <i class="fa-solid fa-camera"></i>
+                                    </div>
+                                    <div class="font-bold text-[#E07A5F] text-[6.5px] border-b border-[#E07A5F]/10 pb-0.5 uppercase">Personal Info</div>
+                                    <div class="grid grid-cols-3 gap-y-0.5 text-[#333]">
+                                        <span class="font-semibold">Name</span><span class="col-span-2">: Sneha Iyer</span>
+                                        <span>Birth</span><span class="col-span-2">: 19 May 1998</span>
+                                    </div>
+                                    <div class="font-bold text-[#E07A5F] text-[6.5px] border-b border-[#E07A5F]/10 pb-0.5 uppercase pt-1 clear-both">Work & Family</div>
+                                    <div class="grid grid-cols-3 gap-y-0.5 text-[#333]">
+                                        <span class="font-semibold">Role</span><span class="col-span-2">: Research Lead</span>
+                                        <span>Father</span><span class="col-span-2">: G. Iyer (Retd. Bank VP)</span>
+                                    </div>
+                                </div>
+                                <!-- Traditional ornamental red/gold border accent inside -->
+                                <div class="absolute top-1 left-1 bottom-1 right-1 border border-[#E07A5F]/20 pointer-events-none"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Overlay Details -->
+                        <div class="p-5 border-t border-gold/15 bg-white flex justify-between items-center">
+                            <div>
+                                <h3 class="font-playfair font-bold text-royal-black text-lg">Contemporary Rose</h3>
+                                <p class="text-xs text-royal-muted">Rose Gold & Geometric</p>
+                            </div>
+                            <span class="bg-[#E07A5F]/10 text-[#E07A5F] font-semibold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full">Chic</span>
+                        </div>
+
+                        <!-- Hover Overlay -->
+                        <div class="template-overlay absolute inset-0 bg-royal-black/85 backdrop-blur-sm opacity-0 transform translate-y-4 transition-all duration-300 flex flex-col justify-center items-center space-y-4 p-6 z-20">
+                            <h4 class="font-playfair text-xl font-bold text-gold text-center">Contemporary Rose</h4>
+                            <p class="text-xs text-white/70 text-center max-w-[200px]">A modern rose-gold design blending subtle geometric grids with premium matrimonial elements.</p>
+                            <div class="flex space-x-3 w-full">
+                                <a href="#live-preview" onclick="selectTemplate('Contemporary Rose')" class="flex-1 text-center py-2.5 bg-gradient-to-r from-gold to-gold-dark rounded-xl text-royal-black text-xs font-bold uppercase tracking-wider hover:scale-105 transition-transform duration-300">
+                                    Use Template
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 3. FEATURES SECTION -->
+    <section id="features" class="py-24 bg-beige relative overflow-hidden">
+        
+        <div class="container mx-auto px-4 md:px-8 relative z-10">
+            
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="text-gold-dark font-playfair font-medium tracking-widest text-sm uppercase">Why Choose Vivah</span>
+                <h2 class="font-playfair text-3xl md:text-5xl font-bold mt-2 text-royal-black">Crafted with Perfection</h2>
+                <div class="w-24 h-0.5 bg-gold mx-auto mt-4 relative">
+                    <div class="absolute -top-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rotate-45 bg-gold-dark border border-white"></div>
+                </div>
+                <p class="text-royal-charcoal/80 font-light mt-6 text-sm md:text-base">
+                    Every element is optimized to present your details cleanly, elegantly, and respectfully.
+                </p>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Feature 1 -->
+                <div class="reveal glass-premium p-8 rounded-3xl border border-gold/15 hover:border-gold/50 shadow-md hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold to-gold-dark flex items-center justify-center text-royal-black shadow-lg shadow-gold/15 group-hover:scale-110 transition-transform duration-300 mb-6">
+                        <i class="fa-solid fa-file-pdf text-2xl"></i>
+                    </div>
+                    <h3 class="font-playfair font-bold text-xl text-royal-black mb-3">Instant PDF Download</h3>
+                    <p class="text-royal-charcoal/80 text-sm font-light leading-relaxed">
+                        Generate high-resolution, pixel-perfect PDF files pre-formatted for standard A4 printing. No page overflows or distorted fonts.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="reveal glass-premium p-8 rounded-3xl border border-gold/15 hover:border-gold/50 shadow-md hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold to-gold-dark flex items-center justify-center text-royal-black shadow-lg shadow-gold/15 group-hover:scale-110 transition-transform duration-300 mb-6">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    </div>
+                    <h3 class="font-playfair font-bold text-xl text-royal-black mb-3">WhatsApp Friendly</h3>
+                    <p class="text-royal-charcoal/80 text-sm font-light leading-relaxed">
+                        Quickly share your generated profile as a direct high-quality PDF or optimized image layout with matchmakers or families.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="reveal glass-premium p-8 rounded-3xl border border-gold/15 hover:border-gold/50 shadow-md hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold to-gold-dark flex items-center justify-center text-royal-black shadow-lg shadow-gold/15 group-hover:scale-110 transition-transform duration-300 mb-6">
+                        <i class="fa-solid fa-wand-magic-sparkles text-2xl"></i>
+                    </div>
+                    <h3 class="font-playfair font-bold text-xl text-royal-black mb-3">Elegant Templates</h3>
+                    <p class="text-royal-charcoal/80 text-sm font-light leading-relaxed">
+                        Designed by traditional graphic experts. Features elegant borders, ethnic icons (Ganesha, Kalash, Swastik), and rich typography colors.
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="reveal glass-premium p-8 rounded-3xl border border-gold/15 hover:border-gold/50 shadow-md hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold to-gold-dark flex items-center justify-center text-royal-black shadow-lg shadow-gold/15 group-hover:scale-110 transition-transform duration-300 mb-6">
+                        <i class="fa-solid fa-mobile-screen-button text-2xl"></i>
+                    </div>
+                    <h3 class="font-playfair font-bold text-xl text-royal-black mb-3">Mobile Responsive</h3>
+                    <p class="text-royal-charcoal/80 text-sm font-light leading-relaxed">
+                        Craft your complete profile comfortably on your phone, tablet, or desktop. The builder interface is optimized for every screen size.
+                    </p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="reveal glass-premium p-8 rounded-3xl border border-gold/15 hover:border-gold/50 shadow-md hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold to-gold-dark flex items-center justify-center text-royal-black shadow-lg shadow-gold/15 group-hover:scale-110 transition-transform duration-300 mb-6">
+                        <i class="fa-solid fa-language text-2xl"></i>
+                    </div>
+                    <h3 class="font-playfair font-bold text-xl text-royal-black mb-3">Multi-language Support</h3>
+                    <p class="text-royal-charcoal/80 text-sm font-light leading-relaxed">
+                        Create profiles in English, Hindi, Gujarati, Marathi, Telugu and other regional languages instantly to connect with community elders.
+                    </p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="reveal glass-premium p-8 rounded-3xl border border-gold/15 hover:border-gold/50 shadow-md hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold to-gold-dark flex items-center justify-center text-royal-black shadow-lg shadow-gold/15 group-hover:scale-110 transition-transform duration-300 mb-6">
+                        <i class="fa-solid fa-sliders text-2xl"></i>
+                    </div>
+                    <h3 class="font-playfair font-bold text-xl text-royal-black mb-3">Easy Customization</h3>
+                    <p class="text-royal-charcoal/80 text-sm font-light leading-relaxed">
+                        Rearrange fields, hide photo sections, edit titles, and select color profiles dynamically. Zero layout breaks or complex form fields.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 4. HOW IT WORKS SECTION -->
+    <section id="how-it-works" class="py-24 bg-white relative">
+        <div class="container mx-auto px-4 md:px-8 relative z-10">
+            
+            <div class="text-center max-w-2xl mx-auto mb-20 reveal">
+                <span class="text-gold-dark font-playfair font-medium tracking-widest text-sm uppercase">Simplicity Combined with Elegance</span>
+                <h2 class="font-playfair text-3xl md:text-5xl font-bold mt-2 text-royal-black">How It Works</h2>
+                <div class="w-24 h-0.5 bg-gold mx-auto mt-4 relative">
+                    <div class="absolute -top-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rotate-45 bg-gold-dark border border-white"></div>
+                </div>
+                <p class="text-royal-charcoal/80 font-light mt-6 text-sm md:text-base">
+                    Follow four easy steps to build a high-quality Matrimonial CV ready to download.
+                </p>
+            </div>
+
+            <!-- Connected Timeline Grid -->
+            <div class="relative">
+                <!-- Connector Line for Desktop -->
+                <div class="hidden lg:block absolute top-[60px] left-8 right-8 h-0.5 bg-gradient-to-r from-gold/10 via-gold to-gold/10 z-0"></div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 relative z-10">
+                    
+                    <!-- Step 1 -->
+                    <div class="text-center group reveal">
+                        <div class="relative w-24 h-24 mx-auto mb-6 flex items-center justify-center rounded-full bg-beige-light border-2 border-[#800020] shadow-lg shadow-burgundy/10 group-hover:scale-110 transition-transform duration-300 z-10">
+                            <!-- Floating Step Number -->
+                            <span class="absolute -top-2 -right-2 w-7 h-7 rounded-full bg-[#800020] border border-gold flex items-center justify-center text-gold text-xs font-bold font-playfair">1</span>
+                            <i class="fa-solid fa-pen-to-square text-3xl text-[#800020]"></i>
+                        </div>
+                        <h3 class="font-playfair font-bold text-lg text-royal-black mb-2">1. Fill Details</h3>
+                        <p class="text-royal-muted text-xs px-4">Enter personal, family, educational, horoscope and contact details into our structured form.</p>
+                    </div>
+ 
+                    <!-- Step 2 -->
+                    <div class="text-center group reveal" style="transition-delay: 150ms;">
+                        <div class="relative w-24 h-24 mx-auto mb-6 flex items-center justify-center rounded-full bg-beige-light border-2 border-gold shadow-lg shadow-gold/15 group-hover:scale-110 transition-transform duration-300 z-10">
+                            <!-- Floating Step Number -->
+                            <span class="absolute -top-2 -right-2 w-7 h-7 rounded-full bg-gold-dark border border-white flex items-center justify-center text-white text-xs font-bold font-playfair">2</span>
+                            <i class="fa-solid fa-palette text-3xl text-gold-dark"></i>
+                        </div>
+                        <h3 class="font-playfair font-bold text-lg text-royal-black mb-2">2. Choose Template</h3>
+                        <p class="text-royal-muted text-xs px-4">Select from a range of gorgeous, high-class traditional and contemporary Indian design patterns.</p>
+                    </div>
+ 
+                    <!-- Step 3 -->
+                    <div class="text-center group reveal" style="transition-delay: 300ms;">
+                        <div class="relative w-24 h-24 mx-auto mb-6 flex items-center justify-center rounded-full bg-beige-light border-2 border-[#0A1931] shadow-lg shadow-sapphire/10 group-hover:scale-110 transition-transform duration-300 z-10">
+                            <!-- Floating Step Number -->
+                            <span class="absolute -top-2 -right-2 w-7 h-7 rounded-full bg-[#0A1931] border border-gold flex items-center justify-center text-gold text-xs font-bold font-playfair">3</span>
+                            <i class="fa-solid fa-eye text-3xl text-[#0A1931]"></i>
+                        </div>
+                        <h3 class="font-playfair font-bold text-lg text-royal-black mb-2">3. Live Preview</h3>
+                        <p class="text-royal-muted text-xs px-4">Review the layout instantly. Switch templates or adjust details live before committing to download.</p>
+                    </div>
+ 
+                    <!-- Step 4 -->
+                    <div class="text-center group reveal" style="transition-delay: 450ms;">
+                        <div class="relative w-24 h-24 mx-auto mb-6 flex items-center justify-center rounded-full bg-beige-light border-2 border-[#0F5132] shadow-lg shadow-emerald/10 group-hover:scale-110 transition-transform duration-300 z-10">
+                            <!-- Floating Step Number -->
+                            <span class="absolute -top-2 -right-2 w-7 h-7 rounded-full bg-[#0F5132] border border-gold flex items-center justify-center text-gold text-xs font-bold font-playfair">4</span>
+                            <i class="fa-solid fa-download text-3xl text-[#0F5132]"></i>
+                        </div>
+                        <h3 class="font-playfair font-bold text-lg text-royal-black mb-2">4. Download & Share</h3>
+                        <p class="text-royal-muted text-xs px-4">Get your high-definition watermark-free PDF instantly and share with families or matchmakers.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5. LIVE PREVIEW INTERACTIVE BUILDER (WOW factor) -->
+    <section id="live-preview" class="py-24 bg-beige relative overflow-hidden">
+        
+        <div class="container mx-auto px-4 md:px-8 relative z-10">
+            
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="text-gold-dark font-playfair font-medium tracking-widest text-sm uppercase">Interactive Sandbox</span>
+                <h2 class="font-playfair text-3xl md:text-5xl font-bold mt-2 text-royal-black font-bold">Try the Live Builder</h2>
+                <div class="w-24 h-0.5 bg-gold mx-auto mt-4 relative">
+                    <div class="absolute -top-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rotate-45 bg-gold-dark border border-white"></div>
+                </div>
+                <p class="text-royal-charcoal/80 font-light mt-6 text-sm md:text-base">
+                    Type your details below and see the elegant design preview update live on the right. Try switching templates!
+                </p>
+            </div>
+
+            <!-- Main Flex Interactive Area -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+                
+                <!-- Left: Form Controls Box -->
+                <div class="lg:col-span-5 bg-white p-6 md:p-8 rounded-3xl border border-gold/15 shadow-xl flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-center pb-4 border-b border-gold/10">
+                            <span class="font-playfair font-bold text-royal-black text-xl flex items-center gap-2">
+                                <i class="fa-solid fa-keyboard text-gold-dark text-lg"></i>
+                                Enter Information
+                            </span>
+                            <span class="text-[10px] bg-gold/10 text-gold-dark px-3 py-1 rounded-full font-semibold uppercase tracking-wider">Live Sync</span>
+                        </div>
+
+                        <!-- Form Fields -->
+                        <div class="space-y-4 text-xs md:text-sm">
+                            
+                            <!-- Template Selector inside form -->
+                            <div>
+                                <label class="block text-xs font-semibold text-royal-black uppercase tracking-wider mb-2">Select Design Template</label>
+                                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+                                    <button onclick="changeMockTemplate('Royal Crimson', '#800020')" class="mock-theme-btn border-2 border-[#800020] bg-white text-[#800020] font-bold py-2 px-2.5 rounded-xl hover:scale-102 transition-all flex items-center justify-between text-[11px]">
+                                        <span>Crimson</span>
+                                        <i class="fa-solid fa-circle-check text-[9px] opacity-100"></i>
+                                    </button>
+                                    <button onclick="changeMockTemplate('Golden Grace', '#D4AF37')" class="mock-theme-btn border border-gold/20 bg-white text-royal-black py-2 px-2.5 rounded-xl hover:border-gold hover:scale-102 transition-all flex items-center justify-between text-[11px]">
+                                        <span>Gold</span>
+                                        <i class="fa-solid fa-circle-check text-[9px] opacity-0"></i>
+                                    </button>
+                                    <button onclick="changeMockTemplate('Elite Minimalist', '#0D0D0D')" class="mock-theme-btn border border-gold/20 bg-white text-royal-black py-2 px-2.5 rounded-xl hover:border-gold hover:scale-102 transition-all flex items-center justify-between text-[11px]">
+                                        <span>Minimal</span>
+                                        <i class="fa-solid fa-circle-check text-[9px] opacity-0"></i>
+                                    </button>
+                                    <button onclick="changeMockTemplate('Royal Blue Royalty', '#0A1931')" class="mock-theme-btn border border-gold/20 bg-white text-royal-black py-2 px-2.5 rounded-xl hover:border-gold hover:scale-102 transition-all flex items-center justify-between text-[11px]">
+                                        <span>Blue</span>
+                                        <i class="fa-solid fa-circle-check text-[9px] opacity-0"></i>
+                                    </button>
+                                    <button onclick="changeMockTemplate('Emerald Prosperity', '#0F5132')" class="mock-theme-btn border border-gold/20 bg-white text-royal-black py-2 px-2.5 rounded-xl hover:border-gold hover:scale-102 transition-all flex items-center justify-between text-[11px]">
+                                        <span>Emerald</span>
+                                        <i class="fa-solid fa-circle-check text-[9px] opacity-0"></i>
+                                    </button>
+                                    <button onclick="changeMockTemplate('Contemporary Rose', '#E07A5F')" class="mock-theme-btn border border-gold/20 bg-white text-royal-black py-2 px-2.5 rounded-xl hover:border-gold hover:scale-102 transition-all flex items-center justify-between text-[11px]">
+                                        <span>Rose</span>
+                                        <i class="fa-solid fa-circle-check text-[9px] opacity-0"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Name Field -->
+                            <div>
+                                <label for="form-name" class="block text-xs font-semibold text-royal-muted uppercase tracking-wider mb-1">Full Name</label>
+                                <input type="text" id="form-name" value="Devendra R. Patel" placeholder="Ex: Rahul Sharma" class="w-full px-4 py-3 rounded-xl border border-beige-dark focus:outline-none focus:border-gold text-royal-black font-medium transition-colors">
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-4">
+                                <!-- Birth Date -->
+                                <div>
+                                    <label for="form-dob" class="block text-xs font-semibold text-royal-muted uppercase tracking-wider mb-1">Birth Date</label>
+                                    <input type="text" id="form-dob" value="Oct 14, 1996" placeholder="Ex: Nov 25, 1995" class="w-full px-4 py-3 rounded-xl border border-beige-dark focus:outline-none focus:border-gold text-royal-black font-medium transition-colors">
+                                </div>
+                                <!-- Birth Time -->
+                                <div>
+                                    <label for="form-time" class="block text-xs font-semibold text-royal-muted uppercase tracking-wider mb-1">Birth Time</label>
+                                    <input type="text" id="form-time" value="08:35 AM" placeholder="Ex: 11:20 AM" class="w-full px-4 py-3 rounded-xl border border-beige-dark focus:outline-none focus:border-gold text-royal-black font-medium transition-colors">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-4">
+                                <!-- Rashi -->
+                                <div>
+                                    <label for="form-rashi" class="block text-xs font-semibold text-royal-muted uppercase tracking-wider mb-1">Rashi / Gothra</label>
+                                    <input type="text" id="form-rashi" value="Tula / Chitra" placeholder="Ex: Mesh / Kashyap" class="w-full px-4 py-3 rounded-xl border border-beige-dark focus:outline-none focus:border-gold text-royal-black font-medium transition-colors">
+                                </div>
+                                <!-- Height -->
+                                <div>
+                                    <label for="form-height" class="block text-xs font-semibold text-royal-muted uppercase tracking-wider mb-1">Height</label>
+                                    <input type="text" id="form-height" value="5 ft 10 in" placeholder="Ex: 5 ft 8 in" class="w-full px-4 py-3 rounded-xl border border-beige-dark focus:outline-none focus:border-gold text-royal-black font-medium transition-colors">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-4">
+                                <!-- Education -->
+                                <div>
+                                    <label for="form-edu" class="block text-xs font-semibold text-royal-muted uppercase tracking-wider mb-1">Education</label>
+                                    <input type="text" id="form-edu" value="B.Tech Computer Science" placeholder="Ex: MBA Finance" class="w-full px-4 py-3 rounded-xl border border-beige-dark focus:outline-none focus:border-gold text-royal-black font-medium transition-colors">
+                                </div>
+                                <!-- Job -->
+                                <div>
+                                    <label for="form-job" class="block text-xs font-semibold text-royal-muted uppercase tracking-wider mb-1">Profession</label>
+                                    <input type="text" id="form-job" value="Senior Software Engineer" placeholder="Ex: Business Owner" class="w-full px-4 py-3 rounded-xl border border-beige-dark focus:outline-none focus:border-gold text-royal-black font-medium transition-colors">
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- PDF Action triggers -->
+                    <div class="pt-6 border-t border-gold/10 mt-6 flex flex-col gap-3">
+                        <button onclick="simulatePdfDownload()" class="w-full py-4 rounded-full font-bold uppercase tracking-wider text-royal-black bg-gradient-to-r from-gold via-gold-shimmer to-gold-dark hover:scale-102 active:scale-98 shadow-lg hover:shadow-gold/15 transition-all duration-300 flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-file-arrow-down text-lg"></i>
+                            <span>Download PDF Biodata</span>
+                        </button>
+                        <div class="text-[10px] text-royal-muted text-center flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-shield-halved text-green-600"></i>
+                            <span>100% Secure & Ads free download</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Mockup Render Box -->
+                <div class="lg:col-span-7 flex flex-col items-center justify-center relative">
+                    <!-- Glassmorphism Ring vector behind mockup -->
+                    <div class="absolute w-[400px] h-[400px] rounded-full bg-gold/10 blur-[80px] pointer-events-none z-0"></div>
+
+                    <!-- Laptop Container Mockup -->
+                    <div class="w-full max-w-[480px] md:max-w-[540px] aspect-[1/1.414] bg-white rounded-3xl border-[8px] border-[#e9d288] p-8 md:p-12 shadow-2xl relative z-10 transition-all duration-500 overflow-hidden" id="live-mockup-page">
+                        
+                        <!-- Mock Page Corner Gold Motifs -->
+                        <div class="absolute top-4 left-4 w-8 h-8 border-t-4 border-l-4 transition-colors duration-500" id="corner-tl" style="border-color: #800020;"></div>
+                        <div class="absolute top-4 right-4 w-8 h-8 border-t-4 border-r-4 transition-colors duration-500" id="corner-tr" style="border-color: #800020;"></div>
+                        <div class="absolute bottom-4 left-4 w-8 h-8 border-b-4 border-l-4 transition-colors duration-500" id="corner-bl" style="border-color: #800020;"></div>
+                        <div class="absolute bottom-4 right-4 w-8 h-8 border-b-4 border-r-4 transition-colors duration-500" id="corner-br" style="border-color: #800020;"></div>
+
+                        <!-- Template Top Banner Header -->
+                        <div class="text-center border-b-2 border-double pb-4 mb-6 transition-colors duration-500" id="mockup-header-border" style="border-color: #800020;">
+                            <div class="flex justify-center space-x-1.5 mb-1.5">
+                                <i class="fa-solid fa-hands-praying text-sm transition-colors duration-500" id="mockup-icon" style="color: #800020;"></i>
+                                <span class="text-[10px] md:text-xs font-playfair tracking-widest font-bold uppercase transition-colors duration-500" id="mockup-shree" style="color: #800020;">|| Shree Ganeshaya Namah ||</span>
+                            </div>
+                            <h3 class="font-playfair text-xl md:text-2xl font-bold tracking-wider text-royal-black uppercase" id="mockup-title">BIODATA</h3>
+                        </div>
+
+                        <!-- Mockup Profile Layout -->
+                        <div class="space-y-6 md:space-y-8 text-xs md:text-sm">
+                            
+                            <!-- Profile Photo Block & Personal Details -->
+                            <div class="space-y-4">
+                                <div class="float-right w-24 h-32 md:w-28 md:h-36 border border-dashed rounded-lg p-1 bg-beige-light flex items-center justify-center shadow-inner ml-4">
+                                    <div class="w-full h-full bg-[#fdfbf7] flex flex-col items-center justify-center text-royal-muted opacity-45">
+                                        <i class="fa-solid fa-image-portrait text-3xl mb-1.5"></i>
+                                        <span class="text-[9px] uppercase tracking-wider font-semibold">Photo Attached</span>
+                                    </div>
+                                </div>
+
+                                <div class="space-y-3">
+                                    <h4 class="font-bold tracking-widest uppercase border-b pb-1 text-xs transition-colors duration-500" id="heading-personal" style="color: #800020; border-color: rgba(128, 0, 32, 0.15);">Personal Details</h4>
+                                    <div class="grid grid-cols-12 gap-y-2 text-royal-black">
+                                        <span class="col-span-4 text-royal-muted font-medium text-[11px] md:text-xs">Full Name</span>
+                                        <span class="col-span-8 font-bold text-[12px] md:text-sm" id="mockup-name">: Devendra R. Patel</span>
+
+                                        <span class="col-span-4 text-royal-muted font-medium text-[11px] md:text-xs">Date of Birth</span>
+                                        <span class="col-span-8 font-semibold" id="mockup-dob">: Oct 14, 1996</span>
+
+                                        <span class="col-span-4 text-royal-muted font-medium text-[11px] md:text-xs">Time of Birth</span>
+                                        <span class="col-span-8" id="mockup-time">: 08:35 AM</span>
+
+                                        <span class="col-span-4 text-royal-muted font-medium text-[11px] md:text-xs">Rashi / Gothra</span>
+                                        <span class="col-span-8" id="mockup-rashi">: Tula / Chitra</span>
+
+                                        <span class="col-span-4 text-royal-muted font-medium text-[11px] md:text-xs">Height</span>
+                                        <span class="col-span-8" id="mockup-height">: 5 ft 10 in</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Career details -->
+                            <div class="space-y-3 pt-4 clear-both">
+                                <h4 class="font-bold tracking-widest uppercase border-b pb-1 text-xs transition-colors duration-500" id="heading-career" style="color: #800020; border-color: rgba(128, 0, 32, 0.15);">Education & Profession</h4>
+                                <div class="grid grid-cols-12 gap-y-2 text-royal-black">
+                                    <span class="col-span-4 text-royal-muted font-medium text-[11px] md:text-xs">Qualification</span>
+                                    <span class="col-span-8 font-bold" id="mockup-edu">: B.Tech Computer Science</span>
+
+                                    <span class="col-span-4 text-royal-muted font-medium text-[11px] md:text-xs">Occupation</span>
+                                    <span class="col-span-8 font-semibold" id="mockup-job">: Senior Software Engineer</span>
+
+                                    <span class="col-span-4 text-royal-muted font-medium text-[11px] md:text-xs">Employer</span>
+                                    <span class="col-span-8">: Tech Corp Software (Pune)</span>
+                                </div>
+                            </div>
+
+                            <!-- Family Information -->
+                            <div class="space-y-3 pt-2">
+                                <h4 class="font-bold tracking-widest uppercase border-b pb-1 text-xs transition-colors duration-500" id="heading-family" style="color: #800020; border-color: rgba(128, 0, 32, 0.15);">Family Background</h4>
+                                <div class="grid grid-cols-12 gap-y-2 text-royal-black">
+                                    <span class="col-span-4 text-royal-muted font-medium text-[11px] md:text-xs">Father's Name</span>
+                                    <span class="col-span-8">: Rajesh Patel (Industrialist)</span>
+
+                                    <span class="col-span-4 text-royal-muted font-medium text-[11px] md:text-xs">Mother's Name</span>
+                                    <span class="col-span-8">: Sunita Patel (Homemaker)</span>
+
+                                    <span class="col-span-4 text-royal-muted font-medium text-[11px] md:text-xs">Family Wealth</span>
+                                    <span class="col-span-8">: Owns 3 BHK Flat, Agri Land in Gujarat</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Elegant Watermark watermark -->
+                        <div class="absolute bottom-16 right-12 opacity-[0.03] text-[#800020] pointer-events-none transform -rotate-12 transition-colors duration-500" id="watermark-logo">
+                            <i class="fa-solid fa-om text-9xl"></i>
+                        </div>
+                    </div>
+
+                    <!-- Small Tip bubble underneath preview -->
+                    <div class="mt-6 glass-premium py-2 px-4 rounded-full text-xs text-royal-charcoal flex items-center space-x-2 border border-gold/20 shadow-sm z-10">
+                        <i class="fa-solid fa-lightbulb text-gold-dark"></i>
+                        <span>Looking for more columns? Customize template fonts and order in editor panel.</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 6. TESTIMONIALS SECTION -->
+    <section class="py-24 bg-white relative">
+        <div class="container mx-auto px-4 md:px-8 relative z-10">
+            
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="text-gold-dark font-playfair font-medium tracking-widest text-sm uppercase">Success Stories</span>
+                <h2 class="font-playfair text-3xl md:text-5xl font-bold mt-2 text-royal-black">From Biodata to Blessings</h2>
+                <div class="w-24 h-0.5 bg-gold mx-auto mt-4 relative">
+                    <div class="absolute -top-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rotate-45 bg-gold-dark border border-white"></div>
+                </div>
+                <p class="text-royal-charcoal/80 font-light mt-6 text-sm md:text-base">
+                    Read how our elegant biodatas helped create matches and leaves a powerful first impression on families.
+                </p>
+            </div>
+
+            <!-- Testimonials Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Testimonial 1 -->
+                <div class="reveal glass-premium p-8 rounded-3xl border border-gold/15 shadow-md flex flex-col justify-between hover:shadow-xl transition-all duration-300">
+                    <div>
+                        <!-- Stars -->
+                        <div class="flex text-gold space-x-1 mb-4">
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star text-xs"></i>
+                        </div>
+                        <p class="text-royal-charcoal text-sm leading-relaxed italic font-light mb-6">
+                            "The template designs are incredibly royal and beautiful. It took me less than 5 minutes to create an elegant biodata for my son. Standard layouts on other websites looked very basic, but Vivah templates are unmatched!"
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-3 pt-4 border-t border-gold/10">
+                        <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center text-gold-dark font-bold font-playfair">SP</div>
+                        <div>
+                            <h4 class="font-bold text-xs text-royal-black font-playfair">Sunita Patel</h4>
+                            <span class="text-[10px] text-royal-muted">Ahmedabad, Gujarat</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="reveal glass-premium p-8 rounded-3xl border border-gold/15 shadow-md flex flex-col justify-between hover:shadow-xl transition-all duration-300">
+                    <div>
+                        <!-- Stars -->
+                        <div class="flex text-gold space-x-1 mb-4">
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star text-xs"></i>
+                        </div>
+                        <p class="text-royal-charcoal text-sm leading-relaxed italic font-light mb-6">
+                            "I created my own biodata using the 'Elite Minimalist' layout. The PDF formatting is spot on and prints beautifully on A4 paper. My family received compliments on how clear and well-structured the profile looked."
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-3 pt-4 border-t border-gold/10">
+                        <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center text-gold-dark font-bold font-playfair">AS</div>
+                        <div>
+                            <h4 class="font-bold text-xs text-royal-black font-playfair">Amit Sharma</h4>
+                            <span class="text-[10px] text-royal-muted">Pune, Maharashtra</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="reveal glass-premium p-8 rounded-3xl border border-gold/15 shadow-md flex flex-col justify-between hover:shadow-xl transition-all duration-300">
+                    <div>
+                        <!-- Stars -->
+                        <div class="flex text-gold space-x-1 mb-4">
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star text-xs"></i>
+                        </div>
+                        <p class="text-royal-charcoal text-sm leading-relaxed italic font-light mb-6">
+                            "I recommend Vivah to all my clients who need quickly formatted, premium profiles. The WhatsApp sharing options and multi-language entries are highly useful for matching criteria within communities."
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-3 pt-4 border-t border-gold/10">
+                        <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center text-gold-dark font-bold font-playfair">KI</div>
+                        <div>
+                            <h4 class="font-bold text-xs text-royal-black font-playfair">Kavita Iyer</h4>
+                            <span class="text-[10px] text-royal-muted">Matrimonial Matchmaker</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 7. PRICING SECTION -->
+    <section id="pricing" class="py-24 bg-beige relative overflow-hidden">
+        
+        <div class="container mx-auto px-4 md:px-8 relative z-10">
+            
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="text-gold-dark font-playfair font-medium tracking-widest text-sm uppercase">Transparent Pricing</span>
+                <h2 class="font-playfair text-3xl md:text-5xl font-bold mt-2 text-royal-black font-bold">Simple Premium Plans</h2>
+                <div class="w-24 h-0.5 bg-gold mx-auto mt-4 relative">
+                    <div class="absolute -top-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rotate-45 bg-gold-dark border border-white"></div>
+                </div>
+                <p class="text-royal-charcoal/80 font-light mt-6 text-sm md:text-base">
+                    Invest in a lifetime memory. Generate unlimited versions or get premium layouts instantly.
+                </p>
+            </div>
+
+            <!-- Monthly/Lifetime Switcher -->
+            <div class="flex justify-center items-center space-x-3 mb-12 reveal">
+                <span class="text-xs uppercase font-semibold text-royal-muted">Single Profile</span>
+                <label class="relative inline-flex items-center cursor-pointer">
+                    <input type="checkbox" id="pricing-toggle" class="sr-only peer" onchange="togglePricingPrices()">
+                    <div class="w-11 h-6 bg-beige-dark peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-gold-dark after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-royal-black"></div>
+                </label>
+                <span class="text-xs uppercase font-bold text-gold-dark flex items-center gap-1.5">
+                    <span>Unlimited Access</span>
+                    <span class="bg-gold/10 text-gold-dark text-[9px] px-2 py-0.5 rounded-full border border-gold/30">Save 40%</span>
+                </span>
+            </div>
+
+            <!-- Pricing Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch max-w-6xl mx-auto">
+                
+                <!-- Card 1: Free -->
+                <div class="reveal glass-premium p-8 rounded-3xl border border-gold/15 flex flex-col justify-between hover:-translate-y-1 transition-all duration-300">
+                    <div class="space-y-6">
+                        <div>
+                            <span class="text-xs uppercase tracking-widest font-semibold text-royal-muted">Free Trial</span>
+                            <h3 class="font-playfair font-bold text-2xl text-royal-black mt-1">Basic Layout</h3>
+                            <p class="text-xs text-royal-muted font-light mt-2">Test out layout configuration and preview formatting.</p>
+                        </div>
+                        <div class="flex items-baseline">
+                            <span class="text-2xl font-bold font-playfair">₹</span>
+                            <span class="text-5xl font-playfair font-extrabold text-royal-black" id="price-free">0</span>
+                            <span class="text-royal-muted text-xs ml-2">/ one download</span>
+                        </div>
+                        <ul class="space-y-3.5 text-xs text-royal-charcoal font-medium pt-4 border-t border-gold/10">
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-circle-check text-gold-dark"></i>
+                                <span>1 Basic Template Access</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-circle-check text-gold-dark"></i>
+                                <span>No Profile Photo Upload</span>
+                            </li>
+                            <li class="flex items-center space-x-2 text-royal-muted">
+                                <i class="fa-solid fa-circle-xmark"></i>
+                                <span>PDF Download with Watermark</span>
+                            </li>
+                            <li class="flex items-center space-x-2 text-royal-muted">
+                                <i class="fa-solid fa-circle-xmark"></i>
+                                <span>No Premium Accents or Icons</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="pt-8">
+                        <a href="#live-preview" class="block w-full py-3.5 rounded-xl text-center text-xs font-bold uppercase tracking-wider text-royal-black border border-gold/40 hover:bg-gold/5 active:scale-98 transition-all duration-300">
+                            Get Started
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Premium (Highlighted Center Card) -->
+                <div class="reveal bg-royal-black text-white p-8 rounded-3xl border-2 border-gold shadow-2xl relative flex flex-col justify-between scale-100 lg:scale-[1.05] z-10 gold-border-glow-intense">
+                    <!-- Popular Tag badge -->
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-gold to-gold-dark text-royal-black text-[9px] uppercase tracking-widest font-extrabold px-4 py-1 rounded-full shadow-lg border border-white/20">
+                        Most Popular
+                    </div>
+
+                    <div class="space-y-6">
+                        <div>
+                            <span class="text-xs uppercase tracking-widest font-semibold text-gold">Matrimonial Best</span>
+                            <h3 class="font-playfair font-bold text-2xl text-white mt-1">Premium Gold</h3>
+                            <p class="text-xs text-white/60 font-light mt-2">Access all premium templates with unlimited updates.</p>
+                        </div>
+                        <div class="flex items-baseline">
+                            <span class="text-2xl font-bold font-playfair text-gold">₹</span>
+                            <span class="text-5xl font-playfair font-extrabold text-gold" id="price-premium">249</span>
+                            <span class="text-white/60 text-xs ml-2" id="term-premium">/ lifetime access</span>
+                        </div>
+                        <ul class="space-y-3.5 text-xs text-white/90 font-medium pt-4 border-t border-white/10">
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-circle-check text-gold"></i>
+                                <span>Access to All 6 Premium Themes</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-circle-check text-gold"></i>
+                                <span>Photo Attachment Support</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-circle-check text-gold"></i>
+                                <span class="font-bold">No Watermarks on Download</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-circle-check text-gold"></i>
+                                <span>Unlimited PDF Downloads</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-circle-check text-gold"></i>
+                                <span>Instant WhatsApp Sharing Options</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="pt-8">
+                        <a href="#live-preview" class="block w-full py-4 rounded-xl text-center text-xs font-bold uppercase tracking-wider text-royal-black bg-gradient-to-r from-gold via-gold-shimmer to-gold-dark hover:scale-103 active:scale-97 shadow-lg hover:shadow-gold/20 transition-all duration-300">
+                            Buy Premium Gold
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Elite Gold -->
+                <div class="reveal glass-premium p-8 rounded-3xl border border-gold/15 flex flex-col justify-between hover:-translate-y-1 transition-all duration-300">
+                    <div class="space-y-6">
+                        <div>
+                            <span class="text-xs uppercase tracking-widest font-semibold text-royal-muted">Exclusive Elite</span>
+                            <h3 class="font-playfair font-bold text-2xl text-royal-black mt-1">Elite Matrimonial</h3>
+                            <p class="text-xs text-royal-muted font-light mt-2">Get personalized review + templates.</p>
+                        </div>
+                        <div class="flex items-baseline">
+                            <span class="text-2xl font-bold font-playfair">₹</span>
+                            <span class="text-5xl font-playfair font-extrabold text-royal-black" id="price-gold">499</span>
+                            <span class="text-royal-muted text-xs ml-2" id="term-gold">/ single profile review</span>
+                        </div>
+                        <ul class="space-y-3.5 text-xs text-royal-charcoal font-medium pt-4 border-t border-gold/10">
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-circle-check text-gold-dark"></i>
+                                <span>Includes Premium Gold Plan Benefits</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-circle-check text-gold-dark"></i>
+                                <span>Grammar & Description Review</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-circle-check text-gold-dark"></i>
+                                <span>Astro details verification guide</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-circle-check text-gold-dark"></i>
+                                <span class="font-semibold">Priority 24/7 Support Desk</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="pt-8">
+                        <a href="#live-preview" class="block w-full py-3.5 rounded-xl text-center text-xs font-bold uppercase tracking-wider text-royal-black border border-gold/40 hover:bg-gold/5 active:scale-98 transition-all duration-300">
+                            Subscribe Elite
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 8. FAQ SECTION (Accordion UI) -->
+    <section id="faqs" class="py-24 bg-white relative">
+        <div class="container mx-auto px-4 md:px-8 relative z-10">
+            
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="text-gold-dark font-playfair font-medium tracking-widest text-sm uppercase">Quick Answers</span>
+                <h2 class="font-playfair text-3xl md:text-5xl font-bold mt-2 text-royal-black">Frequently Asked Questions</h2>
+                <div class="w-24 h-0.5 bg-gold mx-auto mt-4 relative">
+                    <div class="absolute -top-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rotate-45 bg-gold-dark border border-white"></div>
+                </div>
+                <p class="text-royal-charcoal/80 font-light mt-6 text-sm md:text-base">
+                    Find solutions to basic doubts regarding PDF downloads, customization, and payment methods.
+                </p>
+            </div>
+
+            <!-- Accordion Container -->
+            <div class="max-w-3xl mx-auto space-y-4">
+                
+                <!-- FAQ 1 -->
+                <div class="reveal border border-gold/15 rounded-2xl overflow-hidden bg-beige-light/50 transition-all duration-300 shadow-sm" id="faq-item-1">
+                    <button class="w-full py-5 px-6 flex items-center justify-between text-left focus:outline-none" onclick="toggleFaq(1)">
+                        <span class="font-playfair font-bold text-royal-black text-sm md:text-base">Is the downloaded PDF formatted correctly for A4 paper printouts?</span>
+                        <div class="w-6 h-6 rounded-full border border-gold/40 flex items-center justify-center text-gold-dark text-xs transition-transform duration-300" id="faq-icon-1">
+                            <i class="fa-solid fa-plus"></i>
+                        </div>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out" id="faq-content-1">
+                        <div class="p-6 pt-0 text-xs md:text-sm text-royal-charcoal font-light leading-relaxed border-t border-gold/5">
+                            Yes, absolutely. All our premium design templates are strictly calibrated and designed on standard A4 layout grid ratios. You don't have to worry about text spilling onto a second page or border dimensions breaking during printouts.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="reveal border border-gold/15 rounded-2xl overflow-hidden bg-beige-light/50 transition-all duration-300 shadow-sm" id="faq-item-2">
+                    <button class="w-full py-5 px-6 flex items-center justify-between text-left focus:outline-none" onclick="toggleFaq(2)">
+                        <span class="font-playfair font-bold text-royal-black text-sm md:text-base">Can I create a biodata in regional Indian languages?</span>
+                        <div class="w-6 h-6 rounded-full border border-gold/40 flex items-center justify-center text-gold-dark text-xs transition-transform duration-300" id="faq-icon-2">
+                            <i class="fa-solid fa-plus"></i>
+                        </div>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out" id="faq-content-2">
+                        <div class="p-6 pt-0 text-xs md:text-sm text-royal-charcoal font-light leading-relaxed border-t border-gold/5">
+                            Yes. The text boxes in our live editor support Unicode input. You can type or copy-paste text in Hindi, Gujarati, Marathi, Telugu, Tamil, Bengali, or other Indian scripts. Our system will render the fonts accurately on the final PDF download.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="reveal border border-gold/15 rounded-2xl overflow-hidden bg-beige-light/50 transition-all duration-300 shadow-sm" id="faq-item-3">
+                    <button class="w-full py-5 px-6 flex items-center justify-between text-left focus:outline-none" onclick="toggleFaq(3)">
+                        <span class="font-playfair font-bold text-royal-black text-sm md:text-base">Can I upload a profile photo and position it correctly?</span>
+                        <div class="w-6 h-6 rounded-full border border-gold/40 flex items-center justify-center text-gold-dark text-xs transition-transform duration-300" id="faq-icon-3">
+                            <i class="fa-solid fa-plus"></i>
+                        </div>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out" id="faq-content-3">
+                        <div class="p-6 pt-0 text-xs md:text-sm text-royal-charcoal font-light leading-relaxed border-t border-gold/5">
+                            Yes, our premium templates feature designated space slots for profile photographs. You can upload a JPG/PNG image directly inside the creator, crop or frame it neatly, and it will be embedded with golden-bordered frames in the downloaded PDF.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="reveal border border-gold/15 rounded-2xl overflow-hidden bg-beige-light/50 transition-all duration-300 shadow-sm" id="faq-item-4">
+                    <button class="w-full py-5 px-6 flex items-center justify-between text-left focus:outline-none" onclick="toggleFaq(4)">
+                        <span class="font-playfair font-bold text-royal-black text-sm md:text-base">Is my personal information secure on this platform?</span>
+                        <div class="w-6 h-6 rounded-full border border-gold/40 flex items-center justify-center text-gold-dark text-xs transition-transform duration-300" id="faq-icon-4">
+                            <i class="fa-solid fa-plus"></i>
+                        </div>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out" id="faq-content-4">
+                        <div class="p-6 pt-0 text-xs md:text-sm text-royal-charcoal font-light leading-relaxed border-t border-gold/5">
+                            We take data privacy very seriously. All information entered in the live editor is processed client-side. We do not store or use your personal bio details, photos, or contact cards on our servers without your explicit permission.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 9. FOOTER -->
+    <footer class="bg-royal-black text-white pt-20 pb-8 relative overflow-hidden border-t-2 border-gold/30">
+        
+        <!-- Subtle Grid Pattern for Footer -->
+        <div class="absolute inset-0 pointer-events-none opacity-[0.02]">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="footer-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#footer-grid)" />
+            </svg>
+        </div>
+
+        <div class="container mx-auto px-4 md:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-white/10">
+                
+                <!-- Col 1: Logo & Info -->
+                <div class="lg:col-span-4 space-y-6">
+                    <a href="#" class="flex items-center space-x-2 group">
+                        <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center border border-gold transition-transform group-hover:rotate-[15deg] duration-300">
+                            <i class="fa-solid fa-om text-royal-black text-lg"></i>
+                        </div>
+                        <span class="font-playfair text-xl md:text-2xl font-bold tracking-wider text-white">
+                            VIVAH<span class="text-gold">.</span>
+                        </span>
+                    </a>
+                    <p class="text-royal-muted text-xs leading-relaxed font-light">
+                        Crafting beautiful memories with elegant templates, traditional styles, and custom typography configurations for prospective Indian couples worldwide.
+                    </p>
+                    <!-- Social icons -->
+                    <div class="flex space-x-3 pt-2">
+                        <a href="#" class="w-8 h-8 rounded-full border border-white/10 hover:border-gold hover:text-gold flex items-center justify-center text-xs text-royal-muted transition-all duration-300">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-8 h-8 rounded-full border border-white/10 hover:border-gold hover:text-gold flex items-center justify-center text-xs text-royal-muted transition-all duration-300">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-8 h-8 rounded-full border border-white/10 hover:border-gold hover:text-gold flex items-center justify-center text-xs text-royal-muted transition-all duration-300">
+                            <i class="fa-brands fa-pinterest-p"></i>
+                        </a>
+                        <a href="#" class="w-8 h-8 rounded-full border border-white/10 hover:border-gold hover:text-gold flex items-center justify-center text-xs text-royal-muted transition-all duration-300">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="lg:col-span-2 space-y-4">
+                    <h4 class="font-playfair font-bold text-sm tracking-widest text-gold uppercase">Product</h4>
+                    <ul class="space-y-2.5 text-xs text-royal-muted font-light">
+                        <li><a href="#templates" class="hover:text-gold transition-colors">Premium Templates</a></li>
+                        <li><a href="#live-preview" class="hover:text-gold transition-colors">Live Editor Sandbox</a></li>
+                        <li><a href="#features" class="hover:text-gold transition-colors">Core Features</a></li>
+                        <li><a href="#pricing" class="hover:text-gold transition-colors">Pricing Plans</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Support -->
+                <div class="lg:col-span-2 space-y-4">
+                    <h4 class="font-playfair font-bold text-sm tracking-widest text-gold uppercase">Resources</h4>
+                    <ul class="space-y-2.5 text-xs text-royal-muted font-light">
+                        <li><a href="#faqs" class="hover:text-gold transition-colors">Help Center / FAQs</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Matrimonial Tips</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Kundali Matching</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Sitemap</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Newsletter -->
+                <div class="lg:col-span-4 space-y-4">
+                    <h4 class="font-playfair font-bold text-sm tracking-widest text-gold uppercase">Get Design Updates</h4>
+                    <p class="text-royal-muted text-xs font-light">Subscribe to get notified when we launch new floral wedding themes.</p>
+                    
+                    <form onsubmit="event.preventDefault(); alert('Thank you for subscribing!');" class="flex flex-col sm:flex-row gap-2 pt-2">
+                        <input type="email" placeholder="Your Email Address" required class="flex-grow px-4 py-3 rounded-xl bg-royal-dark border border-white/10 focus:outline-none focus:border-gold text-xs text-white">
+                        <button type="submit" class="py-3 px-5 rounded-xl bg-gradient-to-r from-gold to-gold-dark text-royal-black text-xs font-bold uppercase tracking-wider shadow-md hover:scale-105 active:scale-95 transition-transform duration-300">
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Bottom Credits -->
+            <div class="flex flex-col md:flex-row items-center justify-between pt-8 text-[11px] text-royal-muted font-light">
+                <p>&copy; 2026 Vivah Matrimonial. All rights reserved. Made for premium matrimonial profiles.</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-gold transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-gold transition-colors">Terms of Service</a>
+                    <a href="#" class="hover:text-gold transition-colors">Cookie Preferences</a>
+                </div>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT FOR DYNAMIC INTERACTIVE EFFECTS -->
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

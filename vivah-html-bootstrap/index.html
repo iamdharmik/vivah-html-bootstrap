@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vivah — Indian Marriage Biodata Builder</title>
+    <meta
+      name="description"
+      content="Create, customize, and download high-resolution A4 PDF and PNG Indian marriage biodatas in English, Hindi, Gujarati, and Marathi."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+
+    <!-- Custom Vivah Theme CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="sticky-top glass-premium">
+      <nav class="navbar navbar-expand-md py-2">
+        <div class="container">
+          <a class="navbar-brand font-display fs-4 fw-bold d-flex align-items-center gap-2 text-dark" href="#">
+            <span class="brand-om-badge">ॐ</span>
+            <span>VIVAH<span style="color: #D4AF37;">.</span></span>
+          </a>
+
+          <button
+            class="navbar-toggler border border-warning-subtle"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#vivahNavbar"
+            aria-controls="vivahNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="vivahNavbar">
+            <ul class="navbar-nav mx-auto mb-2 mb-md-0 gap-md-4 fw-medium small">
+              <li class="nav-item">
+                <a class="nav-link text-dark" href="#templates">Templates</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-dark" href="#builder">Builder</a>
+              </li>
+              <li class="nav-item">
+                <button
+                  type="button"
+                  class="nav-link btn btn-link text-dark text-decoration-none fw-medium small px-0 js-open-existing"
+                >
+                  My Biodatas
+                </button>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-dark" href="#faqs">FAQs</a>
+              </li>
+            </ul>
+
+            <a
+              href="#builder"
+              class="btn btn-gold-gradient rounded-pill px-4 py-2 text-uppercase"
+              style="font-size: 12px; letter-spacing: 0.06em;"
+            >
+              Create Biodata
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO SECTION -->
+      <section class="hero-section py-5">
+        <div class="hero-glow" style="top:-80px;left:-80px;width:360px;height:360px;background:rgba(128,0,32,0.10);"></div>
+        <div class="hero-glow" style="top:20%;right:-80px;width:400px;height:400px;background:rgba(212,175,55,0.16);"></div>
+
+        <div class="container py-lg-4 position-relative" style="z-index: 2;">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-7 text-center text-lg-start">
+              <p class="text-uppercase fw-semibold mb-3" style="font-size: 12px; letter-spacing: 0.08em; color: #800020;">
+                Auspicious Indian Matrimonial Profiles · A4 Print Ready
+              </p>
+              <h1 class="font-display fw-bold display-5 mb-3 text-dark" style="line-height: 1.12;">
+                Create Beautiful
+                <span class="gold-text-gradient fst-italic fw-normal">Marriage Biodata</span>
+                in Minutes
+              </h1>
+              <p class="text-secondary fs-6 mb-4 mx-auto mx-lg-0" style="max-width: 560px; line-height: 1.65;">
+                Choose a curated template, customize colors, emblems, and photo framing, enter personal, career, family, and partner expectation details, review your complete live preview, and export a print-ready PDF or PNG.
+              </p>
+
+              <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3 mb-4">
+                <a
+                  href="#builder"
+                  class="btn btn-gold-gradient rounded-pill px-4 py-3 text-uppercase"
+                  style="font-size: 13px; letter-spacing: 0.06em;"
+                >
+                  Create Biodata Now
+                </a>
+                <a
+                  href="#templates"
+                  class="btn btn-outline-gold rounded-pill px-4 py-3 text-uppercase"
+                  style="font-size: 13px; letter-spacing: 0.06em;"
+                >
+                  View Templates ↓
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-outline-dark rounded-pill px-4 py-3 text-uppercase fw-semibold js-open-existing"
+                  style="font-size: 12px; letter-spacing: 0.06em;"
+                >
+                  Edit Existing Biodata
+                </button>
+              </div>
+
+              <div class="row pt-4 border-top border-warning-subtle mx-auto mx-lg-0 text-start" style="max-width: 480px;">
+                <div class="col-4">
+                  <div class="font-display fs-3 fw-bold text-dark">25,000+</div>
+                  <div class="text-muted" style="font-size: 12px;">Biodatas Created</div>
+                </div>
+                <div class="col-4">
+                  <div class="font-display fs-3 fw-bold text-dark">4 Themes</div>
+                  <div class="text-muted" style="font-size: 12px;">Custom Color & Photo</div>
+                </div>
+                <div class="col-4">
+                  <div class="font-display fs-3 fw-bold text-dark">4 Languages</div>
+                  <div class="text-muted" style="font-size: 12px;">PDF & PNG Export</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-5 d-flex justify-content-center">
+              <div class="hero-mini-card">
+                <div class="text-center border-bottom border-warning pb-2 mb-3">
+                  <div class="font-display fw-semibold text-uppercase" style="font-size: 10px; color: #AA7C11; letter-spacing: 0.08em;">
+                    || Shree Ganeshaya Namah ||
+                  </div>
+                  <div class="font-display fw-bold text-dark" style="font-size: 15px; letter-spacing: 0.08em;">
+                    BIODATA
+                  </div>
+                </div>
+                <div style="font-size: 10px;">
+                  <div
+                    class="float-end ms-2 mb-2 border rounded d-flex flex-column align-items-center justify-content-center text-center"
+                    style="width:72px;height:88px;border-color:#AA7C11 !important;background:#FDFBF7;color:#AA7C11;"
+                  >
+                    <span style="font-size:8px;font-weight:600;">PHOTO SLOT</span>
+                  </div>
+                  <div class="fw-bold text-uppercase border-bottom pb-1 mb-1" style="font-size:9px;color:#AA7C11;">
+                    Personal Details
+                  </div>
+                  <div class="mb-1"><strong>Name:</strong> Devendra R. Patel</div>
+                  <div class="mb-1"><strong>Birth:</strong> Oct 14, 1996</div>
+                  <div class="mb-1"><strong>Rashi:</strong> Tula / Chitra</div>
+                  <div class="fw-bold text-uppercase border-bottom pb-1 mb-1 mt-2 clearfix" style="font-size:9px;color:#AA7C11;">
+                    Education & Career
+                  </div>
+                  <div class="mb-1"><strong>Education:</strong> B.Tech CS</div>
+                  <div class="mb-1"><strong>Role:</strong> Senior Software Eng.</div>
+                  <div class="fw-bold text-uppercase border-bottom pb-1 mb-1 mt-2" style="font-size:9px;color:#AA7C11;">
+                    Family Information
+                  </div>
+                  <div class="mb-1"><strong>Father:</strong> Rajesh Patel</div>
+                  <div><strong>Mother:</strong> Sunita Patel</div>
+                </div>
+                <div class="hero-corner" style="top:8px;left:8px;border-top:2px solid #AA7C11;border-left:2px solid #AA7C11;"></div>
+                <div class="hero-corner" style="top:8px;right:8px;border-top:2px solid #AA7C11;border-right:2px solid #AA7C11;"></div>
+                <div class="hero-corner" style="bottom:8px;left:8px;border-bottom:2px solid #AA7C11;border-left:2px solid #AA7C11;"></div>
+                <div class="hero-corner" style="bottom:8px;right:8px;border-bottom:2px solid #AA7C11;border-right:2px solid #AA7C11;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TEMPLATE SHOWCASE -->
+      <section id="templates" class="py-5 bg-white position-relative">
+        <div class="traditional-pattern position-absolute top-0 start-0 w-100 h-100 pe-none"></div>
+        <div class="container py-4 position-relative" style="z-index: 2;">
+          <div class="text-center mx-auto mb-4" style="max-width: 640px;">
+            <p class="text-uppercase fw-semibold mb-1" style="font-size: 12px; letter-spacing: 0.08em; color: #AA7C11;">
+              Step 1 · Signature Collection
+            </p>
+            <h2 class="font-display fw-bold fs-1 text-dark">Choose Your Biodata Design</h2>
+            <p class="text-secondary small mt-2">
+              Select any of our 4 curated designs below — the live preview and PDF/PNG export adapt instantly to match your chosen theme.
+            </p>
+          </div>
+
+          <div id="templateFilterBar" class="d-flex flex-wrap justify-content-center gap-2 mb-5"></div>
+          <div id="templateShowcaseGrid" class="row g-4"></div>
+        </div>
+      </section>
+
+      <!-- BIODATA BUILDER -->
+      <section id="builder" class="builder-section py-5">
+        <div class="container py-4">
+          <div class="d-flex flex-column flex-lg-row align-items-lg-end justify-content-between gap-3 mb-4">
+            <div>
+              <p class="text-uppercase fw-semibold mb-1" style="font-size: 12px; letter-spacing: 0.08em; color: #AA7C11;">
+                Automatic Biodata Studio
+              </p>
+              <h2 class="font-display fw-bold fs-1 text-dark mb-1">Build & Preview Your Biodata</h2>
+              <p class="text-secondary small mb-0">
+                Step 1: Choose Template · Step 2: Fill or Remove Details · Step 3: Complete Live Preview · Step 4: Preview & Download
+              </p>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2">
+              <button
+                type="button"
+                class="btn btn-light border border-warning-subtle rounded-3 px-3 py-2 fw-semibold js-open-existing"
+                style="font-size: 12px;"
+              >
+                Load Existing Biodata
+              </button>
+              <button
+                type="button"
+                id="btnFillSample"
+                class="btn btn-light border rounded-3 px-3 py-2 fw-medium"
+                style="font-size: 12px;"
+              >
+                Fill Sample
+              </button>
+              <button
+                type="button"
+                id="btnClearForm"
+                class="btn btn-light border rounded-3 px-3 py-2 fw-medium text-secondary"
+                style="font-size: 12px;"
+              >
+                Clear Form
+              </button>
+            </div>
+          </div>
+
+          <!-- Saved Pass Indicator -->
+          <div id="activeRecordBanner" class="alert bg-dark text-white border border-warning rounded-4 d-none align-items-center gap-3 mb-4">
+            <span class="badge bg-warning text-dark">SAVED</span>
+            <div class="small" id="activeRecordBannerText"></div>
+          </div>
+
+          <div class="row g-4 align-items-start">
+            <!-- LEFT: 4-TAB FORM -->
+            <div class="col-lg-6">
+              <div class="builder-card">
+                <div class="row g-0 builder-tabs" id="builderTabs">
+                  <div class="col-6 col-sm-3">
+                    <button type="button" class="builder-tab-btn active" data-tab="design">
+                      1. Style & Photo
+                    </button>
+                  </div>
+                  <div class="col-6 col-sm-3">
+                    <button type="button" class="builder-tab-btn" data-tab="personal">
+                      2. Personal
+                    </button>
+                  </div>
+                  <div class="col-6 col-sm-3">
+                    <button type="button" class="builder-tab-btn" data-tab="career">
+                      3. Career
+                    </button>
+                  </div>
+                  <div class="col-6 col-sm-3">
+                    <button type="button" class="builder-tab-btn" data-tab="family">
+                      4. Family & More
+                    </button>
+                  </div>
+                </div>
+
+                <div class="p-4">
+                  <div id="builderTabBody"></div>
+
+                  <div id="customFieldPanel" class="pt-3 mt-4 border-top d-none">
+                    <p class="fw-semibold text-secondary mb-2" style="font-size: 12px;" id="customFieldTitle"></p>
+                    <div class="row g-2 mb-2">
+                      <div class="col-sm-4">
+                        <input
+                          type="text"
+                          id="customFieldLabel"
+                          class="form-control form-control-vivah"
+                          placeholder="Label (e.g. Maternal Uncle)"
+                          style="font-size: 12px;"
+                        />
+                      </div>
+                      <div class="col-sm-6">
+                        <input
+                          type="text"
+                          id="customFieldValue"
+                          class="form-control form-control-vivah"
+                          placeholder="Value (e.g. Shri Rameshbhai)"
+                          style="font-size: 12px;"
+                        />
+                      </div>
+                      <div class="col-sm-2 d-grid">
+                        <button
+                          type="button"
+                          id="btnAddCustomField"
+                          class="btn btn-outline-dark rounded-3 fw-semibold"
+                          style="font-size: 12px;"
+                        >
+                          + Add
+                        </button>
+                      </div>
+                    </div>
+                    <div id="customFieldList" class="vstack gap-1"></div>
+                  </div>
+
+                  <div class="pt-4 mt-4 border-top">
+                    <p id="validationNotice" class="text-danger fw-medium text-center small mb-2 d-none"></p>
+                    <button
+                      type="button"
+                      id="btnOpenPreviewConfirm"
+                      class="btn btn-gold-gradient w-100 py-3 rounded-3 text-uppercase"
+                      style="font-size: 13px; letter-spacing: 0.06em;"
+                    >
+                      Preview Complete Biodata & Download
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT: COMPLETE LIVE PREVIEW -->
+            <div class="col-lg-6 d-flex flex-column align-items-center">
+              <div id="liveSheetContainer" class="w-100 d-flex justify-content-center"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section id="how-it-works" class="py-5 bg-white">
+        <div class="container py-4">
+          <div class="text-center mx-auto mb-5" style="max-width: 600px;">
+            <p class="text-uppercase fw-semibold mb-1" style="font-size: 12px; letter-spacing: 0.08em; color: #AA7C11;">
+              Simple 4-Step Flow
+            </p>
+            <h2 class="font-display fw-bold fs-1 text-dark">How It Works</h2>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-sm-6 col-lg-3">
+              <div class="step-card">
+                <div class="font-display fs-3 fw-bold mb-2" style="color: #800020;">01.</div>
+                <h3 class="font-display fs-5 fw-bold text-dark">Choose Template</h3>
+                <p class="text-secondary small mb-0">
+                  Pick from curated royal, floral, ivory scrollwork, or mandala designs and customize colors & emblems.
+                </p>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <div class="step-card">
+                <div class="font-display fs-3 fw-bold mb-2" style="color: #AA7C11;">02.</div>
+                <h3 class="font-display fs-5 fw-bold text-dark">Fill Details</h3>
+                <p class="text-secondary small mb-0">
+                  Enter personal, horoscope, education, career, family, partner expectations, and contact details—or remove unwanted rows.
+                </p>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <div class="step-card">
+                <div class="font-display fs-3 fw-bold mb-2" style="color: #0A1931;">03.</div>
+                <h3 class="font-display fs-5 fw-bold text-dark">Complete Preview</h3>
+                <p class="text-secondary small mb-0">
+                  Inspect your full biodata from top to bottom including photo framing, career, family, and contact sections.
+                </p>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <div class="step-card">
+                <div class="font-display fs-3 fw-bold mb-2" style="color: #0F5132;">04.</div>
+                <h3 class="font-display fs-5 fw-bold text-dark">Instant Download</h3>
+                <p class="text-secondary small mb-0">
+                  Download your clean, high-resolution PDF and PNG immediately after reviewing the complete preview.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section id="testimonials" class="py-5 border-top" style="background-color: #FDFBF7;">
+        <div class="container py-4">
+          <div class="text-center mx-auto mb-5" style="max-width: 640px;">
+            <p class="text-uppercase fw-semibold mb-1" style="font-size: 12px; letter-spacing: 0.08em; color: #AA7C11;">
+              Trusted by Indian Families
+            </p>
+            <h2 class="font-display fw-bold fs-1 text-dark">Stories & Reviews</h2>
+            <p class="text-secondary small mt-2 mb-0">
+              Hear from parents, brides, and grooms across India who prepared their wedding biodata with Vivah.
+            </p>
+          </div>
+          <div id="testimonialsGrid" class="row g-4"></div>
+        </div>
+      </section>
+
+      <!-- FAQS -->
+      <section id="faqs" class="py-5" style="background-color: #F7F3E9;">
+        <div class="container py-4" style="max-width: 780px;">
+          <div class="text-center mb-4">
+            <p class="text-uppercase fw-semibold mb-1" style="font-size: 12px; letter-spacing: 0.08em; color: #AA7C11;">
+              Quick Answers
+            </p>
+            <h2 class="font-display fw-bold fs-2 text-dark">Frequently Asked Questions</h2>
+          </div>
+          <div class="accordion accordion-vivah" id="faqAccordion"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-5 border-top border-warning-subtle">
+      <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-4">
+        <div class="d-flex align-items-center gap-3">
+          <span class="brand-om-badge bg-white text-dark">ॐ</span>
+          <div>
+            <div class="font-display fs-5 fw-bold">VIVAH<span style="color:#D4AF37;">.</span></div>
+            <div class="text-secondary" style="font-size: 12px;">Premium Indian Marriage Biodata Builder</div>
+          </div>
+        </div>
+
+        <div class="d-flex flex-wrap justify-content-center gap-4 small">
+          <a href="#templates" class="text-decoration-none text-secondary">Templates</a>
+          <a href="#builder" class="text-decoration-none text-secondary">Live Builder</a>
+          <a href="#testimonials" class="text-decoration-none text-secondary">Testimonials</a>
+          <button type="button" class="btn btn-link p-0 text-decoration-none text-secondary small js-open-existing">
+            My Biodatas
+          </button>
+          <a href="#faqs" class="text-decoration-none text-secondary">FAQs</a>
+          <button type="button" id="btnOpenAdminStudio" class="btn btn-link p-0 text-decoration-none text-secondary small">
+            Template Studio
+          </button>
+        </div>
+
+        <div class="text-secondary small">&copy; 2026 Vivah Matrimonial. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <!-- MODAL 1: COMPLETE PREVIEW & DOWNLOAD -->
+    <div class="modal fade" id="previewConfirmModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content rounded-4 overflow-hidden border border-warning-subtle">
+          <div class="modal-header modal-header-obsidian">
+            <div>
+              <div class="text-uppercase fw-semibold" style="font-size: 11px; color: #D4AF37; letter-spacing: 0.08em;">
+                Complete Biodata Preview
+              </div>
+              <h5 class="modal-title font-display fw-bold">Review Complete Biodata & Download</h5>
+            </div>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-3 p-sm-4" style="background: #F7F3E9;">
+            <div id="modalPreviewSheet" class="d-flex justify-content-center"></div>
+          </div>
+          <div class="modal-footer flex-column align-items-stretch bg-white gap-2">
+            <div
+              id="savedPassBanner"
+              class="d-none align-items-center justify-content-between px-3 py-2 rounded-3 border small"
+              style="background: rgba(15,81,50,0.08); border-color: rgba(15,81,50,0.25) !important; color: #0F5132;"
+            >
+              <span>Saved! Pass Code for future edits: <strong id="savedPassCodeText" class="font-monospace"></strong></span>
+              <button type="button" id="btnCopyPassCode" class="btn btn-link btn-sm text-success fw-semibold p-0">Copy</button>
+            </div>
+            <p id="downloadErrorText" class="text-danger small fw-medium text-center mb-0 d-none"></p>
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+              <button type="button" class="btn btn-outline-secondary rounded-3 px-4 py-2 small fw-semibold" data-bs-dismiss="modal">
+                ← Back to Edit
+              </button>
+              <div class="d-flex flex-column flex-sm-row gap-2 w-100 w-sm-auto justify-content-end">
+                <button
+                  type="button"
+                  id="btnDownloadPng"
+                  class="btn text-white fw-semibold text-uppercase px-4 py-2 rounded-3"
+                  style="background-color: #0F5132; font-size: 12px; letter-spacing: 0.05em;"
+                >
+                  Download PNG
+                </button>
+                <button
+                  type="button"
+                  id="btnDownloadPdf"
+                  class="btn btn-gold-gradient text-uppercase px-4 py-2 rounded-3"
+                  style="font-size: 12px; letter-spacing: 0.05em;"
+                >
+                  Download PDF
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL 2: EXISTING BIODATA LOOKUP -->
+    <div class="modal fade" id="existingModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content rounded-4 overflow-hidden border border-warning-subtle">
+          <div class="modal-header modal-header-obsidian">
+            <div>
+              <div class="text-uppercase fw-semibold" style="font-size: 11px; color: #D4AF37; letter-spacing: 0.08em;">
+                My Saved Biodatas
+              </div>
+              <h5 class="modal-title font-display fw-bold">Open & Edit Existing Biodata</h5>
+            </div>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-4" style="background: #FDFBF7;">
+            <form id="lookupForm" class="d-flex gap-2 mb-3">
+              <input
+                type="text"
+                id="lookupQuery"
+                class="form-control form-control-vivah"
+                placeholder="Enter Pass Code (e.g. VVH-A1B2C3) or Phone Number"
+              />
+              <button type="submit" class="btn btn-gold-gradient px-4 rounded-3 text-uppercase" style="font-size: 12px;">
+                Search
+              </button>
+            </form>
+            <div id="recentPassesBar" class="d-none mb-3">
+              <span class="small text-secondary fw-medium me-2">Recent Pass Codes:</span>
+              <span id="recentPassButtons" class="d-inline-flex flex-wrap gap-1"></span>
+            </div>
+            <p id="lookupError" class="text-danger small fw-medium d-none"></p>
+            <div id="lookupResults" class="vstack gap-3"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL 3: OWNER TEMPLATE STUDIO -->
+    <div class="modal fade" id="adminStudioModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content rounded-4 overflow-hidden border border-warning-subtle">
+          <div class="modal-header modal-header-obsidian">
+            <div>
+              <div class="text-uppercase fw-semibold" style="font-size: 11px; color: #D4AF37; letter-spacing: 0.08em;">
+                Owner Template Studio
+              </div>
+              <h5 class="modal-title font-display fw-bold">Upload Ready-Made Templates</h5>
+            </div>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-4" style="background: #FDFBF7;" id="adminStudioBody"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <!-- Pure Vanilla JS App Modules -->
+    <script src="js/templates.js"></script>
+    <script src="js/sheet.js"></script>
+    <script src="js/export.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
